@@ -1,0 +1,481 @@
+{
+  "version": "2.1",
+  "grade": 3,
+  "volume": "上册",
+  "publisher": "鲁教版",
+  "units": [
+    {
+      "id": "unit1",
+      "title": "Greetings",
+      "titleZh": "问候与介绍",
+      "content": {
+        "greeting": ["A friendly {{word}} can start a happy conversation.", "友好的{{word}}可以开启愉快的交谈。", "Mia waves and gives her teacher a warm {{word}}.", "米娅挥手，向老师送上温暖的{{word}}。"],
+        "hello": ["Mia says {{word}} to her teacher.", "米娅向老师{{word}}。", "The child smiles and says {{word}} to the new friend.", "孩子微笑着向新朋友{{word}}。"],
+        "I": ["{{word}} am a new student.", "{{word}}是一名新学生。", "{{word}} like English songs.", "{{word}}喜欢英语歌曲。"],
+        "am": ["I {{word}} happy today.", "我{{word}}开心。", "I {{word}} ready for class.", "我{{word}}准备好上课了。"],
+        "I'm (I am)": ["{{word}} a student in Grade Three.", "{{word}}一名三年级学生。", "{{word}} happy to see you.", "{{word}}很高兴见到你。"],
+        "hi": ["Tom says {{word}} at the school gate.", "汤姆在校门口{{word}}。", "{{word}}, Mia! How are you?", "{{word}}，米娅！你好吗？"],
+        "Miss": ["{{word}} Li teaches us English.", "李{{word}}教我们英语。", "We say good morning to {{word}} Wang.", "我们向王{{word}}问早上好。"],
+        "how": ["{{word}} do you go to school?", "你{{word}}去上学？", "{{word}} are you today?", "你今天{{word}}样？"],
+        "are": ["You {{word}} my good friend.", "你{{word}}我的好朋友。", "They {{word}} in the classroom.", "他们{{word}}教室里。"],
+        "you": ["I can see {{word}} near the door.", "我能看见门附近的{{word}}。", "This card is for {{word}}.", "这张卡片是给{{word}}的。"],
+        "How are you?": ["{{word}} I have a new book.", "{{word}}我有一本新书。", "Mia asks her friend, “{{word}}”", "米娅问朋友：“{{word}}”"],
+        "good": ["This is a {{word}} story.", "这是一个{{word}}故事。", "It is a {{word}} day for a picnic.", "今天是适合野餐的{{word}}日子。"],
+        "morning": ["The sun rises in the {{word}}.", "太阳在{{word}}升起。", "We read together every {{word}}.", "我们每天{{word}}一起阅读。"],
+        "Good morning!": ["{{word}} I am ready for class.", "{{word}}我准备好上课了。", "The class says, “{{word}}”", "全班说：“{{word}}”"],
+        "fine": ["I feel {{word}} today.", "我今天感觉很{{word}}。", "Mia is {{word}} after a good sleep.", "米娅睡好觉后身体很{{word}}。"],
+        "thank": ["I {{word}} my teacher for the book.", "我因这本书{{word}}老师。", "We {{word}} our parents for the meal.", "我们为这顿饭{{word}}父母。"],
+        "and": ["Mia has a pen {{word}} a book.", "米娅有一支钢笔{{word}}一本书。", "Tom likes apples {{word}} bananas.", "汤姆喜欢苹果{{word}}香蕉。"],
+        "goodbye": ["We say {{word}} after school.", "放学后我们{{word}}。", "Mia waves {{word}} at the bus stop.", "米娅在公交站挥手{{word}}。"],
+        "bye": ["The boy says {{word}} to his friend.", "男孩向朋友说{{word}}。", "{{word}}, see you tomorrow!", "{{word}}，明天见！"],
+        "see": ["I can {{word}} a bird in the tree.", "我能{{word}}树上有一只鸟。", "We {{word}} our teacher every day.", "我们每天都能{{word}}老师。"],
+        "tomorrow": ["We will meet {{word}} morning.", "我们{{word}}早上见。", "The school trip is {{word}}.", "学校旅行在{{word}}。"],
+        "See you tomorrow.": ["Mia waves and says, “{{word}}”", "米娅挥手说：“{{word}}”", "The note on the desk says, “{{word}}”", "桌上的便条写着：“{{word}}”"],
+        "Thanks.": ["{{word}} This gift is lovely.", "{{word}}这份礼物真可爱。", "{{word}} for helping me carry the books.", "{{word}}帮我搬书。"],
+        "nice": ["Your drawing is very {{word}}.", "你的画非常{{word}}。", "We had a {{word}} time at the zoo.", "我们在动物园度过了{{word}}时光。"],
+        "to": ["I walk {{word}} school with Mum.", "我和妈妈一起步行{{word}}学校。", "Please give the pencil {{word}} Mia.", "请把铅笔拿{{word}}米娅。"],
+        "meet": ["Nice to {{word}} you.", "很高兴{{word}}你。", "We {{word}} our new teacher today.", "我们今天{{word}}了新老师。"],
+        "Nice to meet you.": ["Tom smiles and says, “{{word}}” to Mia.", "汤姆微笑着对米娅说：“{{word}}”", "At the party, Ben says, “{{word}}”", "在聚会上，本说：“{{word}}”"],
+        "afternoon": ["We play football in the {{word}}.", "我们在{{word}}踢足球。", "The class reads stories every {{word}}.", "全班每天{{word}}读故事。"],
+        "Good afternoon!": ["{{word}} We have music next.", "{{word}}我们接下来上音乐课。", "The teacher greets the visitors: “{{word}}”", "老师向来访者问候：“{{word}}”"],
+        "too": ["I like apples, {{word}}.", "我{{word}}喜欢苹果。", "Mia can sing, {{word}}.", "米娅{{word}}会唱歌。"]
+      },
+      "scenes": [
+        {
+          "id": 1,
+          "title": "校门口问候",
+          "subtitle": "Meet a new student",
+          "wordEns": ["greeting", "hello", "I", "am", "I'm (I am)", "hi", "Miss", "how"],
+          "story": "Mia smiles and gives a cheerful greeting. She says hello to Miss Li: “Hi! I am Mia. I'm new here.” Miss Li asks, “How are you?”",
+          "storyZh": "米娅微笑着，热情地问候。她对李女士说：“嗨！我是米娅。我是新来的。”李女士问：“你好吗？”"
+        },
+        {
+          "id": 2,
+          "title": "早晨问候",
+          "subtitle": "A bright morning",
+          "wordEns": ["are", "you", "How are you?", "good", "morning", "Good morning!", "fine"],
+          "story": "Mia says, “I am fine. How are you?” Miss Li smiles. “Good morning! It is a good morning,” she says.",
+          "storyZh": "米娅说：“我很好。你好吗？”李女士微笑着说：“早上好！这是一个美好的早晨。”"
+        },
+        {
+          "id": 3,
+          "title": "放学告别",
+          "subtitle": "See you tomorrow",
+          "wordEns": ["thank", "and", "goodbye", "bye", "see", "tomorrow", "See you tomorrow.", "Thanks."],
+          "story": "Mia says goodbye and bye. They say, “See you tomorrow.” Mia answers, “Thanks.” She says thank you and smiles.",
+          "storyZh": "米娅说了再见。大家说：“明天见。”米娅回答：“谢谢。”她道谢并微笑。"
+        },
+        {
+          "id": 4,
+          "title": "下午见面",
+          "subtitle": "Meet the new class",
+          "wordEns": ["nice", "to", "meet", "Nice to meet you.", "afternoon", "Good afternoon!", "too"],
+          "story": "“Good afternoon!” says the teacher. Mia replies, “Nice to meet you.” She walks to her new class and says the word too.",
+          "storyZh": "老师说：“下午好！”米娅回答：“很高兴见到你。”她走向新班级，也说了这句话。"
+        }
+      ]
+    },
+    {
+      "id": "unit2",
+      "title": "Names and Friends",
+      "titleZh": "姓名与朋友",
+      "content": {
+        "friend": ["Ben is my best {{word}}.", "本是{{word}}最好的朋友。", "A good {{word}} shares and helps.", "好的{{word}}会分享和帮助。"],
+        "this": ["{{word}} is my new pencil.", "{{word}}是我的新铅笔。", "{{word}} is our classroom.", "{{word}}是我们的教室。"],
+        "is": ["The book {{word}} blue.", "这本书{{word}}蓝色的。", "This {{word}} my red bag.", "这{{word}}我的红书包。"],
+        "Mr": ["{{word}} Green teaches music.", "格林{{word}}教音乐。", "We call our teacher “{{word}}”.", "我们称老师为“{{word}}”。"],
+        "my": ["{{word}} bag is blue.", "{{word}}书包是蓝色的。", "This is {{word}} favourite book.", "这是{{word}}最喜欢的书。"],
+        "what": ["{{word}} is in your bag?", "{{word}}在你书包里？", "{{word}} time is it now?", "现在{{word}}时间？"],
+        "what's (what is)": ["The short form of “what is” is {{word}}.", "“what is”的缩写是 {{word}}。", "Mia asks, “{{word}} in the box?”", "米娅问：“盒子里{{word}}？”"],
+        "your": ["Is this {{word}} pencil?", "这是{{word}}铅笔吗？", "Please write {{word}} name here.", "请在这里写下{{word}}名字。"],
+        "name": ["My {{word}} is Mia.", "我的{{word}}是米娅。", "Please write your {{word}} on the card.", "请把{{word}}写在卡片上。"],
+        "he": ["{{word}} is my new friend.", "{{word}}是我的新朋友。", "{{word}} likes football.", "{{word}}喜欢足球。"],
+        "he's (he is)": ["{{word}} my English teacher.", "{{word}}我的英语老师。", "{{word}} a happy boy.", "{{word}}一个快乐的男孩。"],
+        "she": ["{{word}} is my sister.", "{{word}}是我的妹妹。", "{{word}} has a red bag.", "{{word}}有一个红书包。"],
+        "she's (she is)": ["{{word}} a good singer.", "{{word}}一位好歌手。", "{{word}} my new friend.", "{{word}}我的新朋友。"],
+        "let": ["Please {{word}} me help you.", "请{{word}}我帮你。", "{{word}} the children play outside.", "{{word}}孩子们在外面玩。"],
+        "us": ["Please sit with {{word}}.", "请和{{word}}坐在一起。", "The teacher reads a story to {{word}}.", "老师给{{word}}读故事。"],
+        "let's (let us)": ["{{word}} play a game.", "{{word}}玩游戏吧。", "{{word}} clean the classroom together.", "{{word}}一起打扫教室。"],
+        "start": ["The class will {{word}} at nine.", "课程将在九点{{word}}。", "{{word}} the game when you are ready.", "准备好后{{word}}游戏。"],
+        "OK": ["{{word}}, I will close the window.", "{{word}}，我来关窗户。", "The teacher says {{word}} to our plan.", "老师认为我们的计划{{word}}。"]
+      },
+      "scenes": [
+        {
+          "id": 1,
+          "title": "新朋友",
+          "subtitle": "This is my friend",
+          "wordEns": ["friend", "this", "is", "Mr", "my"],
+          "story": "My friend gives me a red apple. This is Mr Green, and he is kind.",
+          "storyZh": "我的朋友给我一个红苹果。这位是格林先生，他很友善。"
+        },
+        {
+          "id": 2,
+          "title": "询问姓名",
+          "subtitle": "What is your name?",
+          "wordEns": ["what", "what's (what is)", "your", "name"],
+          "story": "What's your name? What class are you in? Please write your name here.",
+          "storyZh": "你叫什么名字？你在哪个班？请在这里写下你的名字。"
+        },
+        {
+          "id": 3,
+          "title": "介绍同学",
+          "subtitle": "He and she",
+          "wordEns": ["he", "he's (he is)", "she", "she's (she is)"],
+          "story": "He is Tom. He's my classmate. She is Mia. She's my friend.",
+          "storyZh": "他是汤姆。他是我的同班同学。她是米娅。她是我的朋友。"
+        },
+        {
+          "id": 4,
+          "title": "开始游戏",
+          "subtitle": "Let us play",
+          "wordEns": ["let", "us", "let's (let us)", "start", "OK"],
+          "story": "Let us play a game. Let's start now. OK?",
+          "storyZh": "让我们玩游戏。现在开始。好吗？"
+        }
+      ]
+    },
+    {
+      "id": "unit3",
+      "title": "My Body",
+      "titleZh": "身体与五官",
+      "content": {
+        "part": ["This is an important {{word}} of my body.", "这是我身体的重要{{word}}。", "Each {{word}} of the picture has a colour.", "图片的每个{{word}}都有颜色。"],
+        "of": ["A picture {{word}} a dog is on the wall.", "墙上有一幅狗{{word}}图片。", "The name {{word}} the school is on the gate.", "学校{{word}}名称写在门上。"],
+        "the": ["{{word}} sun is bright today.", "{{word}}个太阳很明亮。", "Please close {{word}} door.", "请关{{word}}扇门。"],
+        "body": ["My {{word}} has two arms and two legs.", "我的{{word}}有两条胳膊和两条腿。", "Exercise keeps your {{word}} strong.", "运动让{{word}}保持强壮。"],
+        "head": ["Put the hat on your {{word}}.", "把帽子戴在{{word}}上。", "Mia nods her {{word}}.", "米娅点了点{{word}}。"],
+        "oh": ["{{word}}, I see a rainbow!", "{{word}}，我看见彩虹了！", "{{word}}, the box is empty.", "{{word}}，盒子是空的。"],
+        "look": ["Please {{word}} at the blackboard.", "请{{word}}黑板。", "We {{word}} at the picture.", "我们{{word}}图片。"],
+        "arm": ["Raise your left {{word}}.", "抬起左{{word}}。", "The baby waves one {{word}}.", "宝宝挥动一只{{word}}。"],
+        "wow": ["{{word}}, your drawing is beautiful!", "{{word}}，你的画真漂亮！", "{{word}}, the robot can walk!", "{{word}}，机器人会走路！"],
+        "at": ["Mia is {{word}} home.", "米娅{{word}}家。", "Mia is {{word}} the gate.", "米娅{{word}}门口。"],
+        "look at": ["Please {{word}} the picture.", "请{{word}}图片。", "{{word}} the bird in the tree.", "{{word}}树上的鸟。"],
+        "leg": ["The dog has a sore {{word}}.", "狗的{{word}}受伤了。", "She kicks the ball with her right {{word}}.", "她用右{{word}}踢球。"],
+        "ha-ha": ["The funny joke makes Tom say “{{word}}”.", "有趣的笑话让汤姆说“{{word}}”。", "The class laughs, “{{word}}!”", "全班笑道：“{{word}}！”"],
+        "foot": ["My left {{word}} is cold.", "我的左{{word}}很冷。", "The ball touches his {{word}}.", "球碰到了他的{{word}}。"],
+        "yes": ["{{word}}, I can help you.", "{{word}}，我可以帮你。", "{{word}}, the answer is correct.", "{{word}}，答案正确。"],
+        "no": ["{{word}}, the door is not open.", "{{word}}，门没有开。", "{{word}}, I do not want a sweet.", "{{word}}，我不要糖果。"],
+        "it": ["{{word}} is a small red ball.", "{{word}}是一个小红球。", "{{word}} is not my pencil.", "{{word}}不是我的铅笔。"],
+        "it's (it is)": ["{{word}} a sunny day.", "{{word}}一个晴天。", "{{word}} time for lunch.", "{{word}}午饭时间了。"],
+        "a": ["We use {{word}} before a word beginning with a consonant sound.", "在辅音音素开头的单词前，我们会用 {{word}}。", "{{word}} is used before singular nouns beginning with a consonant sound.", "{{word}} 用在以辅音音素开头的单数名词前。"],
+        "small": ["The {{word}} cat sits by the door.", "{{word}}猫坐在门边。", "This shirt is too {{word}} for me.", "这件衬衫对我来说太{{word}}。"],
+        "nose": ["The puppy has a black {{word}}.", "小狗有一个黑{{word}}。", "Touch your {{word}} gently.", "轻轻摸你的{{word}}。"],
+        "big": ["The elephant has {{word}} ears.", "大象有{{word}}耳朵。", "The box is too {{word}} to carry.", "这个箱子太{{word}}，搬不动。"],
+        "eye": ["Mia has something in her left {{word}}.", "米娅左{{word}}里有东西。", "The bird has a bright {{word}}.", "鸟有一只明亮的{{word}}。"],
+        "mouth": ["Please close your {{word}} and listen.", "请闭上{{word}}听。", "The baby opens her {{word}}.", "宝宝张开{{word}}。"],
+        "face": ["Wash your {{word}} before breakfast.", "早饭前洗{{word}}。", "A smile is on Mia's {{word}}.", "米娅{{word}}上带着微笑。"],
+        "me": ["Please give the ball to {{word}}.", "请把球给{{word}}。", "Can you see {{word}} behind the tree?", "你能看见树后的{{word}}吗？"],
+        "cool": ["Your new shoes look {{word}}.", "你的新鞋看起来很{{word}}。", "That robot is really {{word}}.", "那个机器人真{{word}}。"],
+        "ear": ["The rabbit has a long {{word}}.", "兔子有一个长{{word}}。", "Mia hears a song with one {{word}}.", "米娅用一只{{word}}听歌。"],
+        "have": ["I {{word}} two pencils.", "我{{word}}两支铅笔。", "We {{word}} a new teacher.", "我们{{word}}一位新老师。"],
+        "two": ["I can see {{word}} birds.", "我能看见{{word}}只鸟。", "The cat has {{word}} ears.", "猫有{{word}}只耳朵。"],
+        "wing": ["The bird moves one {{word}}.", "鸟挥动一只{{word}}。", "A butterfly has a colourful {{word}}.", "蝴蝶有一只彩色{{word}}。"],
+        "feet": ["My {{word}} are wet after the rain.", "雨后我的{{word}}湿了。", "The baby moves his {{word}}.", "宝宝动了动{{word}}。"],
+        "hand": ["Raise your right {{word}}.", "抬起右{{word}}。", "Please wash your {{word}}.", "请洗{{word}}。"],
+        "an": ["We use {{word}} before a word beginning with a vowel sound.", "在元音音素开头的单词前，我们会用 {{word}}。", "{{word}} is used before singular nouns beginning with a vowel sound.", "{{word}} 用在以元音音素开头的单数名词前。"]
+      },
+      "scenes": [
+        {
+          "id": 1,
+          "title": "认识身体",
+          "subtitle": "Parts of the body",
+          "wordEns": ["part", "of", "the", "body", "head", "look", "arm"],
+          "story": "This part of the body has a head and one arm. Look at the picture.",
+          "storyZh": "身体的这个部分有一个头，还有一条胳膊。看看这幅图。"
+        },
+        {
+          "id": 2,
+          "title": "有趣的动作",
+          "subtitle": "Look and laugh",
+          "wordEns": ["oh", "wow", "at", "look at", "leg", "ha-ha", "foot", "yes", "no"],
+          "story": "Oh, wow! Look at my leg. Ha-ha! My foot is fine. Yes, no problem.",
+          "storyZh": "哦，哇！看我的腿。哈哈！我的脚没事。是的，没问题。"
+        },
+        {
+          "id": 3,
+          "title": "五官游戏",
+          "subtitle": "A funny face",
+          "wordEns": ["it", "it's (it is)", "a", "small", "nose", "big", "eye", "mouth", "face"],
+          "story": "It is a small nose. It's big! An eye, a mouth and a face are here.",
+          "storyZh": "它是一个小鼻子。它变大了！这里有一只眼睛、一张嘴和一张脸。"
+        },
+        {
+          "id": 4,
+          "title": "数一数身体",
+          "subtitle": "A cool monster",
+          "wordEns": ["me", "cool", "ear", "have", "two", "wing", "feet", "hand", "an"],
+          "story": "Show me a cool ear and a wing. Count two feet and one hand. An owl can have a face.",
+          "storyZh": "给我看看一只酷酷的耳朵和一只翅膀。数两只脚和一只手。一只猫头鹰有一张脸。"
+        }
+      ]
+    },
+    {
+      "id": "unit4",
+      "title": "School Things",
+      "titleZh": "学校物品",
+      "content": {
+        "school": ["I go to {{word}} every morning.", "我每天早上去{{word}}。", "Our {{word}} has a big playground.", "我们的{{word}}有一个大操场。"],
+        "thing": ["What is this {{word}}?", "这个{{word}}是什么？", "Put your school {{word}} in the bag.", "把你的学校{{word}}放进书包。"],
+        "new": ["I have a {{word}} pencil.", "我有一支{{word}}铅笔。", "Our classroom has {{word}} desks.", "我们教室有{{word}}课桌。"],
+        "pen": ["Write your name with a {{word}}.", "用{{word}}写下名字。", "The blue {{word}} is on the desk.", "蓝色{{word}}在桌上。"],
+        "pencil": ["Draw a line with your {{word}}.", "用{{word}}画一条线。", "Mia sharpens her {{word}}.", "米娅削{{word}}。"],
+        "eraser": ["Use the {{word}} to clean the line.", "用{{word}}擦掉这条线。", "The pink {{word}} is mine.", "粉色{{word}}是我的。"],
+        "ruler": ["Measure the book with a {{word}}.", "用{{word}}量书本。", "Put the {{word}} in your pencil-case.", "把{{word}}放进铅笔盒。"],
+        "so": ["The box is {{word}} heavy.", "这个箱子{{word}}重。", "Mia is {{word}} happy today.", "米娅今天{{word}}开心。"],
+        "long": ["The snake is very {{word}}.", "蛇非常{{word}}。", "This ruler is {{word}}.", "这把尺子很{{word}}。"],
+        "that": ["{{word}} is my new teacher.", "{{word}}是我的新老师。", "Please look at {{word}} picture.", "请看{{word}}幅画。"],
+        "panda": ["The {{word}} eats bamboo.", "{{word}}吃竹子。", "A {{word}} is sleeping in the tree.", "一只{{word}}正在树上睡觉。"],
+        "schoolbag": ["My {{word}} is heavy today.", "我的{{word}}今天很重。", "Put the books in your {{word}}.", "把书放进{{word}}。"],
+        "pencil-case": ["The {{word}} has three pencils.", "{{word}}里有两支铅笔。", "Mia closes her {{word}}.", "米娅合上{{word}}。"],
+        "don't (do not)": ["I {{word}} like cold water.", "我{{word}}喜欢冷水。", "We {{word}} play in the street.", "我们{{word}}在街上玩。"],
+        "know": ["I {{word}} the answer.", "我{{word}}答案。", "Do you {{word}} the teacher's name?", "你{{word}}老师的名字吗？"],
+        "I don't know.": ["When Mia is unsure, she says, “{{word}}”", "米娅不确定时会说：“{{word}}”", "The answer is not clear, so Tom says, “{{word}}”", "答案不清楚，所以汤姆说：“{{word}}”"],
+        "book": ["This {{word}} has many pictures.", "这本{{word}}里有很多图片。", "Mia reads a {{word}} after dinner.", "米娅晚饭后读{{word}}。"],
+        "crayon": ["Colour the sun with a yellow {{word}}.", "用黄色{{word}}给太阳涂色。", "The red {{word}} is under the desk.", "红色{{word}}在课桌下面。"],
+        "put": ["Please {{word}} the bag on the desk.", "请把书包{{word}}桌上。", "{{word}} your books in the schoolbag.", "把书{{word}}书包里。"],
+        "in": ["The pencil is {{word}} the box.", "铅笔在盒子{{word}}。", "Mia sits {{word}} the classroom.", "米娅坐在教室{{word}}。"],
+        "bag": ["The {{word}} is full of fruit.", "{{word}}里装满了水果。", "Put the ball in your {{word}}.", "把球放进{{word}}。"],
+        "please": ["{{word}} close the window.", "{{word}}关上窗户。", "{{word}} give me the ruler.", "{{word}}给我尺子。"],
+        "mum": ["My {{word}} makes breakfast.", "我的{{word}}做早餐。", "Mia helps {{word}} clean the room.", "米娅帮{{word}}打扫房间。"],
+        "tidy": ["Please keep your desk {{word}}.", "请保持课桌{{word}}。", "We keep the classroom {{word}} after school.", "我们放学后保持教室{{word}}。"],
+        "desk": ["The book is on the {{word}}.", "书在{{word}}上。", "Mia sits at her {{word}}.", "米娅坐在{{word}}旁。"],
+        "boy": ["The {{word}} plays with a kite.", "{{word}}在放风筝。", "A {{word}} opens the door.", "一个{{word}}打开门。"],
+        "our": ["This is {{word}} English teacher.", "这是{{word}}英语老师。", "{{word}} classroom is clean.", "{{word}}教室很干净。"],
+        "room": ["The {{word}} has two windows.", "{{word}}有两扇窗户。", "Please keep the {{word}} quiet.", "请保持{{word}}安静。"]
+      },
+      "scenes": [
+        {
+          "id": 1,
+          "title": "新文具",
+          "subtitle": "School things",
+          "wordEns": ["school", "thing", "new", "pen", "pencil", "eraser", "ruler", "so", "long"],
+          "story": "At school, this new thing is a red pen and a pencil. The eraser is so long, and the ruler is long too.",
+          "storyZh": "在学校里，这个新物品是一支红钢笔和一支铅笔。橡皮很长，尺子也很长。"
+        },
+        {
+          "id": 2,
+          "title": "书包里的熊猫",
+          "subtitle": "What is in the bag?",
+          "wordEns": ["that", "panda", "schoolbag", "pencil-case", "don't (do not)", "know", "I don't know."],
+          "story": "That is a panda on the schoolbag. The pencil-case is here, but I don't know.",
+          "storyZh": "书包上有一只熊猫。铅笔盒在这里，但我不知道。"
+        },
+        {
+          "id": 3,
+          "title": "整理书包",
+          "subtitle": "Pack the books",
+          "wordEns": ["book", "crayon", "put", "in", "bag", "please"],
+          "story": "Put the book and the crayon in the bag, please.",
+          "storyZh": "请把书和蜡笔放进书包里。"
+        },
+        {
+          "id": 4,
+          "title": "整洁教室",
+          "subtitle": "A tidy room",
+          "wordEns": ["mum", "tidy", "desk", "boy", "our", "room"],
+          "story": "Mum says our desk is not tidy. The boy tidies the room with Mum.",
+          "storyZh": "妈妈说我们的课桌不整洁。男孩和妈妈一起整理房间。"
+        }
+      ]
+    },
+    {
+      "id": "unit5",
+      "title": "Colours",
+      "titleZh": "颜色",
+      "content": {
+        "colour": ["My favourite {{word}} is blue.", "我最喜欢的{{word}}是蓝色。", "What {{word}} is the flower?", "这朵花是什么{{word}}？"],
+        "around": ["The children sit {{word}} the table.", "孩子们围坐在桌子{{word}}。", "We walk {{word}} the lake.", "我们在湖{{word}}散步。"],
+        "red": ["The apple is {{word}}.", "苹果是{{word}}。", "Mia wears a {{word}} coat.", "米娅穿着一件{{word}}外套。"],
+        "yellow": ["The sun looks {{word}}.", "太阳看起来是{{word}}。", "A {{word}} butterfly lands on the flower.", "一只{{word}}蝴蝶落在花上。"],
+        "about": ["This book is {{word}} animals.", "这本书是{{word}}动物的。", "We talk {{word}} our school.", "我们谈论{{word}}学校。"],
+        "what about": ["I like blue. {{word}} you?", "我喜欢蓝色。你{{word}}？", "{{word}} playing a game now?", "现在{{word}}玩个游戏？"],
+        "now": ["We are in class {{word}}.", "我们{{word}}在上课。", "Mia is drawing {{word}}.", "米娅{{word}}在画画。"],
+        "orange": ["Mia paints an {{word}} sunset.", "米娅画了一轮{{word}}日落。", "The {{word}} leaf falls from the tree.", "{{word}}树叶从树上落下。"],
+        "make": ["We can {{word}} a rainbow with paint.", "我们可以用颜料{{word}}一道彩虹。", "The colours {{word}} a beautiful picture.", "这些颜色{{word}}了一幅美丽的画。"],
+        "right": ["Your answer is {{word}}.", "你的答案很{{word}}。", "The blue pen is on the {{word}} side.", "蓝色钢笔在{{word}}边。"],
+        "white": ["The snow is {{word}}.", "雪是{{word}}。", "A {{word}} cloud crosses the sky.", "一朵{{word}}云飘过天空。"],
+        "rainbow": ["A {{word}} appears after the rain.", "雨后出现一道{{word}}。", "The children count the colours in the {{word}}.", "孩子们数{{word}}的颜色。"],
+        "green": ["The leaves are {{word}}.", "叶子是{{word}}。", "Mia draws a {{word}} tree.", "米娅画了一棵{{word}}树。"],
+        "else": ["What {{word}} can you see?", "你还能看见{{word}}什么？", "Do you have any {{word}} questions?", "你还有{{word}}问题吗？"],
+        "blue": ["The sky is {{word}}.", "天空是{{word}}。", "The bird has {{word}} wings.", "鸟有{{word}}翅膀。"],
+        "purple": ["The flower is {{word}}.", "这朵花是{{word}}。", "Mia colours the grape {{word}}.", "米娅把葡萄涂成{{word}}。"],
+        "fun": ["The game is very {{word}}.", "这个游戏非常{{word}}。", "Drawing with friends is {{word}}.", "和朋友画画很{{word}}。"],
+        "like": ["I {{word}} red apples.", "我{{word}}红苹果。", "Mia {{word}} her new schoolbag.", "米娅{{word}}她的新书包。"],
+        "black": ["The cat is {{word}}.", "猫是{{word}}。", "The teacher writes with a {{word}} pen.", "老师用{{word}}钢笔写字。"],
+        "brown": ["The bear has {{word}} fur.", "熊有{{word}}毛。", "The desk is {{word}}.", "课桌是{{word}}。"],
+        "pink": ["Mia picks a {{word}} flower.", "米娅摘了一朵{{word}}花。", "Mia has a {{word}} eraser.", "米娅有一块{{word}}橡皮。"]
+      },
+      "scenes": [
+        {
+          "id": 1,
+          "title": "太阳的颜色",
+          "subtitle": "Red and yellow",
+          "wordEns": ["colour", "around", "red", "yellow"],
+          "story": "The colour around the sun is red and yellow.",
+          "storyZh": "太阳周围的颜色是红色和黄色。"
+        },
+        {
+          "id": 2,
+          "title": "一起去画画",
+          "subtitle": "Paint a picture",
+          "wordEns": ["about", "what about", "now", "orange", "make", "right"],
+          "story": "What about the orange paint now? We can make the picture right.",
+          "storyZh": "现在用橙色颜料怎么样？我们可以把画改正确。"
+        },
+        {
+          "id": 3,
+          "title": "彩虹颜色",
+          "subtitle": "Colours in the sky",
+          "wordEns": ["white", "rainbow", "green", "else", "blue", "purple"],
+          "story": "The white rainbow has green, blue and purple lights. What else can you see?",
+          "storyZh": "白色彩虹中有绿色、蓝色和紫色光芒。你还能看到什么？"
+        },
+        {
+          "id": 4,
+          "title": "我的颜色",
+          "subtitle": "Colours I like",
+          "wordEns": ["fun", "like", "black", "brown", "pink"],
+          "story": "It is fun to like the black, brown and pink colours.",
+          "storyZh": "喜欢黑色、棕色和粉色是很有趣的。"
+        }
+      ]
+    },
+    {
+      "id": "unit6",
+      "title": "Numbers and Birthdays",
+      "titleZh": "数字与生日",
+      "content": {
+        "number": ["What {{word}} comes after six?", "六后面的{{word}}是什么？", "Write the correct {{word}} on the card.", "把正确的{{word}}写在卡片上。"],
+        "five": ["There are {{word}} fingers on one hand.", "一只手上共有{{word}}根手指。", "Mia has {{word}} balloons.", "米娅有{{word}}个气球。"],
+        "balloon": ["The red {{word}} floats up.", "红色{{word}}飘了起来。", "Please hold this {{word}}.", "请拿着这个{{word}}。"],
+        "many": ["There are {{word}} stars in the sky.", "天上有{{word}}星星。", "How {{word}} books do you have?", "你有{{word}}本书？"],
+        "how many": ["{{word}} apples are in the basket?", "篮子里有{{word}}苹果？", "{{word}} candles can you see?", "你能看见{{word}}蜡烛？"],
+        "three": ["The cat has {{word}} kittens.", "猫有{{word}}只小猫。", "There are {{word}} books on the desk.", "课桌上有{{word}}本书。"],
+        "here": ["Please sit {{word}}.", "请坐{{word}}。", "Mia is {{word}}.", "米娅{{word}}。"],
+        "Here you are!": ["Mia gives Tom a pencil: “{{word}}”", "米娅给汤姆一支铅笔：“{{word}}”", "Dad hands Mia a gift and says, “{{word}}”", "爸爸把礼物递给米娅说：“{{word}}”"],
+        "one": ["I have {{word}} red ball.", "我有{{word}}个红球。", "There is {{word}} cake on the table.", "桌上放着{{word}}个大蛋糕。"],
+        "four": ["The table has {{word}} legs.", "桌子有{{word}}条腿。", "Four balloons are here, and {{word}} are yellow.", "这里有四个气球，其中{{word}}个是黄色。"],
+        "eight": ["The spider has {{word}} legs.", "蜘蛛有{{word}}条腿。", "Mia is {{word}} years old.", "米娅{{word}}岁。"],
+        "happy": ["Mia feels {{word}} today.", "米娅今天很{{word}}。", "The children look {{word}}.", "孩子们看起来{{word}}。"],
+        "birthday": ["Today is Mia's {{word}}.", "今天是米娅的{{word}}。", "We sing at a {{word}} party.", "我们在{{word}}聚会上唱歌。"],
+        "old": ["The wall is very {{word}}.", "这面墙很{{word}}。", "My grandpa is {{word}}.", "我的爷爷年纪很{{word}}。"],
+        "how old": ["{{word}} are you?", "你{{word}}？", "{{word}} is your sister?", "你妹妹{{word}}？"],
+        "guess": ["Can you {{word}} the number?", "你能{{word}}这个数字吗？", "Please {{word}} what is in the bag.", "请{{word}}书包里是什么。"],
+        "count": ["Let's {{word}} from one to ten.", "让我们从一{{word}}到十。", "Mia can {{word}} the balloons.", "米娅能{{word}}气球。"],
+        "candle": ["A {{word}} is on the cake.", "蛋糕上有一根{{word}}。", "Please light the {{word}}.", "请点燃{{word}}。"],
+        "six": ["The clock shows {{word}} o'clock.", "钟表显示{{word}}点。", "There are {{word}} eggs.", "这里有{{word}}个鸡蛋。"],
+        "seven": ["A rainbow has {{word}} colours.", "彩虹有{{word}}种颜色。", "Mia has {{word}} flowers.", "米娅有{{word}}朵花。"],
+        "you're (you are)": ["{{word}} my good friend.", "{{word}}我的好朋友。", "“{{word}}” is short for “you are”.", "“{{word}}”是 you are 的缩写。"],
+        "for": ["This cake is {{word}} you.", "这个蛋糕是{{word}}你的。", "Mia makes a card {{word}} her mum.", "米娅{{word}}妈妈制作了一张卡片。"],
+        "dad": ["My {{word}} drives me to school.", "我的{{word}}开车送我去学校。", "Mia reads a book with {{word}}.", "米娅和{{word}}一起读书。"],
+        "nine": ["There are {{word}} candles.", "这里有{{word}}根蜡烛。", "The bus arrives at {{word}}.", "公交车在{{word}}点到。"],
+        "ten": ["I can count to {{word}}.", "我能数到{{word}}。", "There are {{word}} fingers.", "有{{word}}根手指。"],
+        "cake": ["The {{word}} smells sweet.", "{{word}}闻起来很香。", "Mum cuts the {{word}}.", "妈妈切开{{word}}。"],
+        "ready": ["We are {{word}} for the party.", "我们为聚会做好了{{word}}。", "Mia feels {{word}} to sing.", "米娅{{word}}唱歌了。"],
+        "we": ["{{word}} are good friends.", "{{word}}是好朋友。", "{{word}} share our toys.", "{{word}}分享玩具。"],
+        "share": ["Please {{word}} the crayons.", "请{{word}}蜡笔。", "Mia and Tom {{word}} a cake.", "米娅和汤姆{{word}}蛋糕。"],
+        "great": ["Your picture is {{word}}.", "你的画很{{word}}。", "We have a {{word}} teacher.", "我们有一位{{word}}老师。"],
+        "heart": ["The card has a red {{word}}.", "卡片上有一颗红{{word}}。", "Mia draws a {{word}} in the sand.", "米娅在沙地上画了一颗{{word}}。"]
+      },
+      "scenes": [
+        {
+          "id": 1,
+          "title": "气球数字",
+          "subtitle": "Numbers everywhere",
+          "wordEns": ["number", "five", "balloon", "many", "how many", "three", "here", "Here you are!"],
+          "story": "The number five is on a balloon. How many balloons can you see? Three are here. Here you are!",
+          "storyZh": "气球上写着数字五。你能看见多少个气球？这里有三个。给你！"
+        },
+        {
+          "id": 2,
+          "title": "生日猜想",
+          "subtitle": "How old are you?",
+          "wordEns": ["one", "four", "eight", "happy", "birthday", "old", "how old", "guess"],
+          "story": "One child is four, and another is eight. We are happy at the birthday. How old are you? Can you guess?",
+          "storyZh": "一个孩子四岁，另一个八岁。我们在生日会上很开心。你几岁？你能猜猜吗？"
+        },
+        {
+          "id": 3,
+          "title": "数蜡烛",
+          "subtitle": "Count the candles",
+          "wordEns": ["count", "candle", "six", "seven", "you're (you are)", "for", "dad", "nine", "ten"],
+          "story": "Count the candles. The candle numbers are six, seven, nine and ten. You're ready for cake, Dad!",
+          "storyZh": "数数蜡烛。蜡烛上的数字是六、七、九和十。爸爸，你已经准备好切蛋糕了！"
+        },
+        {
+          "id": 4,
+          "title": "分享蛋糕",
+          "subtitle": "A great birthday",
+          "wordEns": ["cake", "ready", "we", "share", "great", "heart"],
+          "story": "The cake is ready. We share it and have a great time. A red heart is on it.",
+          "storyZh": "蛋糕准备好了。我们一起分享，度过了美好时光。上面有一颗红心。"
+        }
+      ]
+    },
+    {
+      "id": "unit7",
+      "title": "My Family",
+      "titleZh": "我的家人",
+      "content": {
+        "family": ["My {{word}} has five people.", "我的{{word}}有五口人。", "Mia loves her {{word}}.", "米娅爱她的{{word}}。"],
+        "mother": ["My {{word}} reads with me.", "我的{{word}}和我一起读书。", "Mia helps her {{word}}.", "米娅帮助{{word}}。"],
+        "welcome": ["We say {{word}} to our new friend.", "我们向新朋友表示{{word}}。", "The teacher gives Mia a {{word}} smile.", "老师给米娅一个{{word}}的微笑。"],
+        "father": ["My {{word}} cooks dinner.", "我的{{word}}做晚饭。", "Mia walks with her {{word}}.", "米娅和{{word}}一起散步。"],
+        "brother": ["My {{word}} plays football.", "我的{{word}}踢足球。", "Mia has a little {{word}}.", "米娅有一个小{{word}}。"],
+        "baby": ["The {{word}} is sleeping.", "{{word}}正在睡觉。", "Mia holds the {{word}} gently.", "米娅轻轻抱着{{word}}。"],
+        "sister": ["My {{word}} sings well.", "我的{{word}}唱歌很好。", "Mia and her {{word}} draw together.", "米娅和{{word}}一起画画。"],
+        "woof": ["The dog says “{{word}}”.", "狗叫“{{word}}”。", "A small puppy makes a {{word}} sound.", "小狗发出“{{word}}”的声音。"],
+        "puppy": ["A {{word}} plays in the garden.", "一只{{word}}在花园里玩。", "Mia gives the {{word}} some water.", "米娅给{{word}}一些水。"],
+        "yeah": ["“{{word}},” Mia says with a smile.", "米娅笑着说：“{{word}}。”", "Tom nods and says “{{word}}”.", "汤姆点头说：“{{word}}。”"],
+        "her": ["{{word}} coat is on the chair.", "{{word}}外套在椅子上。", "Mia gives {{word}} sister a book.", "米娅给{{word}}妹妹一本书。"],
+        "isn't (is not)": ["The cat {{word}} hungry.", "这只猫{{word}}饿。", "Mia {{word}} at school today.", "米娅今天{{word}}在学校。"],
+        "grandfather": ["My {{word}} tells funny stories.", "我的{{word}}讲有趣的故事。", "Mia visits her {{word}}.", "米娅看望{{word}}。"],
+        "grandmother": ["My {{word}} bakes bread.", "我的{{word}}烤面包。", "Mia calls her {{word}}.", "米娅给{{word}}打电话。"],
+        "nurse": ["The {{word}} works in a hospital.", "{{word}}在医院工作。", "A {{word}} helps the sick child.", "一位{{word}}帮助生病的孩子。"],
+        "PE": ["We run in {{word}} class.", "我们在{{word}}课上跑步。", "Mia's favourite class is {{word}}.", "米娅最喜欢的课是{{word}}。"],
+        "teacher": ["Our {{word}} reads to us.", "我们的{{word}}给我们读书。", "The {{word}} helps Mia.", "{{word}}帮助米娅。"],
+        "doctor": ["The {{word}} helps sick people.", "{{word}}帮助生病的人。", "Mia's aunt is a {{word}}.", "米娅的阿姨是一名{{word}}。"],
+        "beautiful": ["The garden is {{word}}.", "花园很{{word}}。", "Mia wears a {{word}} dress.", "米娅穿着一件{{word}}裙子。"],
+        "strong": ["The horse is {{word}}.", "这匹马很{{word}}。", "Dad has {{word}} arms.", "爸爸有{{word}}胳膊。"],
+        "cook": ["My dad works as a {{word}}.", "我爸爸是一名{{word}}。", "The {{word}} makes noodle soup.", "这位{{word}}做面汤。"],
+        "tall": ["The tree is very {{word}}.", "这棵树很{{word}}。", "Mia's brother is {{word}}.", "米娅的哥哥很{{word}}。"],
+        "driver": ["The bus {{word}} stops the bus.", "公交{{word}}把车停下。", "Mia's uncle is a {{word}}.", "米娅的叔叔是一名{{word}}。"],
+        "love": ["I {{word}} my family.", "我{{word}}我的家人。", "Mia {{word}} her little sister.", "米娅{{word}}她的妹妹。"]
+      },
+      "scenes": [
+        {
+          "id": 1,
+          "title": "温暖的家",
+          "subtitle": "My family",
+          "wordEns": ["family", "mother", "welcome", "father", "brother", "baby"],
+          "story": "My family can welcome our mother, father, brother and baby.",
+          "storyZh": "我的家人欢迎母亲、父亲、兄弟和宝宝。"
+        },
+        {
+          "id": 2,
+          "title": "小狗汪汪",
+          "subtitle": "A puppy in the house",
+          "wordEns": ["sister", "woof", "puppy", "yeah", "her", "isn't (is not)"],
+          "story": "My sister hears a woof. The puppy says yeah, and her smile isn't small.",
+          "storyZh": "我的妹妹听到“汪汪”声。小狗像是在回答“是的”，她的笑容一点也不小。"
+        },
+        {
+          "id": 3,
+          "title": "家人职业",
+          "subtitle": "People who help",
+          "wordEns": ["grandfather", "grandmother", "nurse", "PE", "teacher", "doctor"],
+          "story": "Grandfather, grandmother, nurse, teacher and doctor all love PE.",
+          "storyZh": "祖父、祖母、护士、老师和医生都喜欢体育课。"
+        },
+        {
+          "id": 4,
+          "title": "我爱家人",
+          "subtitle": "A beautiful family",
+          "wordEns": ["beautiful", "strong", "cook", "tall", "driver", "love"],
+          "story": "The beautiful garden is strong and tall. A cook and a driver work there. They love the place.",
+          "storyZh": "美丽的花园被高大强壮的树木围绕。一名厨师和一名司机在那里工作。他们爱这个地方。"
+        }
+      ]
+    }
+  ]
+}

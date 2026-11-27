@@ -1,0 +1,5282 @@
+{
+  "version": 1,
+  "voice": "en-GB-SoniaNeural",
+  "rate": "-8%",
+  "count": 586,
+  "items": [
+    {
+      "id": "word-0062110de9ed82ba",
+      "kind": "word",
+      "text": "goodbye",
+      "file": "word-0062110de9ed82ba.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-162b1b5b57dc9fd1",
+      "kind": "word",
+      "text": "How are you?",
+      "file": "word-162b1b5b57dc9fd1.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-1a6853c37fe7d7ad",
+      "kind": "word",
+      "text": "morning",
+      "file": "word-1a6853c37fe7d7ad.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-1fb4806235d5df04",
+      "kind": "word",
+      "text": "Good morning!",
+      "file": "word-1fb4806235d5df04.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-2395472711238656",
+      "kind": "word",
+      "text": "greeting",
+      "file": "word-2395472711238656.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-2e36c72eea8440c6",
+      "kind": "word",
+      "text": "you",
+      "file": "word-2e36c72eea8440c6.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-4084eb892386344c",
+      "kind": "word",
+      "text": "Good afternoon!",
+      "file": "word-4084eb892386344c.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-418c039d80ef4fdb",
+      "kind": "word",
+      "text": "thank",
+      "file": "word-418c039d80ef4fdb.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-45f85545448b8da0",
+      "kind": "word",
+      "text": "bye",
+      "file": "word-45f85545448b8da0.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-4daf170f04f0d47c",
+      "kind": "word",
+      "text": "Miss",
+      "file": "word-4daf170f04f0d47c.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-5bf1cbd4f65fa9ad",
+      "kind": "word",
+      "text": "tomorrow",
+      "file": "word-5bf1cbd4f65fa9ad.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-60b781000389883e",
+      "kind": "word",
+      "text": "hello",
+      "file": "word-60b781000389883e.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-6272f66ec0b61df9",
+      "kind": "word",
+      "text": "afternoon",
+      "file": "word-6272f66ec0b61df9.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-828a5b3992882f65",
+      "kind": "word",
+      "text": "too",
+      "file": "word-828a5b3992882f65.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-8ab7a5f1920c2ce8",
+      "kind": "word",
+      "text": "good",
+      "file": "word-8ab7a5f1920c2ce8.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-8f722074d2d6ab5b",
+      "kind": "word",
+      "text": "See you tomorrow.",
+      "file": "word-8f722074d2d6ab5b.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-9381af59e41db3a6",
+      "kind": "word",
+      "text": "are",
+      "file": "word-9381af59e41db3a6.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-99f6c558bc0f431f",
+      "kind": "word",
+      "text": "Nice to meet you.",
+      "file": "word-99f6c558bc0f431f.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-9b83407cdce7cb65",
+      "kind": "word",
+      "text": "fine",
+      "file": "word-9b83407cdce7cb65.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-a1dcb12dd3eeed1d",
+      "kind": "word",
+      "text": "hi",
+      "file": "word-a1dcb12dd3eeed1d.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-ba716a8778c35c79",
+      "kind": "word",
+      "text": "see",
+      "file": "word-ba716a8778c35c79.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-bd8dea8dbb08373e",
+      "kind": "word",
+      "text": "I",
+      "file": "word-bd8dea8dbb08373e.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-cd1d1718f44fff2b",
+      "kind": "word",
+      "text": "I'm",
+      "file": "word-cd1d1718f44fff2b.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-d3ade14b80c41d4d",
+      "kind": "word",
+      "text": "nice",
+      "file": "word-d3ade14b80c41d4d.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-e14eae63b941f4fd",
+      "kind": "word",
+      "text": "to",
+      "file": "word-e14eae63b941f4fd.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-f01aff28a2ba6aa8",
+      "kind": "word",
+      "text": "how",
+      "file": "word-f01aff28a2ba6aa8.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-f6b73edabf39f265",
+      "kind": "word",
+      "text": "and",
+      "file": "word-f6b73edabf39f265.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-f9c5139da7133b1f",
+      "kind": "word",
+      "text": "Thanks.",
+      "file": "word-f9c5139da7133b1f.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-fa679b5af147c7ad",
+      "kind": "word",
+      "text": "am",
+      "file": "word-fa679b5af147c7ad.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-fe80e08831c2dd0e",
+      "kind": "word",
+      "text": "meet",
+      "file": "word-fe80e08831c2dd0e.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "word-15d16b7576ebc51c",
+      "kind": "word",
+      "text": "is",
+      "file": "word-15d16b7576ebc51c.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "word-1e585d1515ca18e6",
+      "kind": "word",
+      "text": "us",
+      "file": "word-1e585d1515ca18e6.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "word-59388175ae44d0c9",
+      "kind": "word",
+      "text": "my",
+      "file": "word-59388175ae44d0c9.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "word-5ab22c621712ce7b",
+      "kind": "word",
+      "text": "your",
+      "file": "word-5ab22c621712ce7b.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "word-675e69ff2a97fb57",
+      "kind": "word",
+      "text": "she's",
+      "file": "word-675e69ff2a97fb57.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "word-6df530b475d9504b",
+      "kind": "word",
+      "text": "she",
+      "file": "word-6df530b475d9504b.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "word-a755c61235f0ad36",
+      "kind": "word",
+      "text": "Mr",
+      "file": "word-a755c61235f0ad36.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "word-b0490740aa52db4a",
+      "kind": "word",
+      "text": "this",
+      "file": "word-b0490740aa52db4a.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "word-c659d68aecb764af",
+      "kind": "word",
+      "text": "what's",
+      "file": "word-c659d68aecb764af.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "word-cd7dfbb2b99619cb",
+      "kind": "word",
+      "text": "friend",
+      "file": "word-cd7dfbb2b99619cb.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "word-e312f4eb8df49a95",
+      "kind": "word",
+      "text": "what",
+      "file": "word-e312f4eb8df49a95.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "word-e87ebbd53aa06505",
+      "kind": "word",
+      "text": "start",
+      "file": "word-e87ebbd53aa06505.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "word-f1d10c497b64cdf5",
+      "kind": "word",
+      "text": "he's",
+      "file": "word-f1d10c497b64cdf5.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "word-f356799b100a2836",
+      "kind": "word",
+      "text": "name",
+      "file": "word-f356799b100a2836.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "word-f6264fb287af28e8",
+      "kind": "word",
+      "text": "OK",
+      "file": "word-f6264fb287af28e8.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "word-f67506a6131c8c12",
+      "kind": "word",
+      "text": "he",
+      "file": "word-f67506a6131c8c12.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "word-fe915b50a77359f6",
+      "kind": "word",
+      "text": "let",
+      "file": "word-fe915b50a77359f6.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "word-ff9f2d683f269a14",
+      "kind": "word",
+      "text": "let's",
+      "file": "word-ff9f2d683f269a14.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "word-01d02af0d503e863",
+      "kind": "word",
+      "text": "of",
+      "file": "word-01d02af0d503e863.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-037d89a37e990133",
+      "kind": "word",
+      "text": "me",
+      "file": "word-037d89a37e990133.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-0530224f25d9e959",
+      "kind": "word",
+      "text": "ear",
+      "file": "word-0530224f25d9e959.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-0a03450e39ab9a00",
+      "kind": "word",
+      "text": "hand",
+      "file": "word-0a03450e39ab9a00.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-12cd7b8a2e5b035f",
+      "kind": "word",
+      "text": "have",
+      "file": "word-12cd7b8a2e5b035f.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-145a58b05c11bc5d",
+      "kind": "word",
+      "text": "wing",
+      "file": "word-145a58b05c11bc5d.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-16255d3f35dd9f58",
+      "kind": "word",
+      "text": "look at",
+      "file": "word-16255d3f35dd9f58.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-27601e7256ec600b",
+      "kind": "word",
+      "text": "eye",
+      "file": "word-27601e7256ec600b.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-34724a40a0439b77",
+      "kind": "word",
+      "text": "foot",
+      "file": "word-34724a40a0439b77.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-386accff6b77452d",
+      "kind": "word",
+      "text": "face",
+      "file": "word-386accff6b77452d.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-5871260d088bb0ab",
+      "kind": "word",
+      "text": "small",
+      "file": "word-5871260d088bb0ab.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-5a037a4cd7157196",
+      "kind": "word",
+      "text": "two",
+      "file": "word-5a037a4cd7157196.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-61b3af72501d3ba0",
+      "kind": "word",
+      "text": "a",
+      "file": "word-61b3af72501d3ba0.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-6872f0501a8b3871",
+      "kind": "word",
+      "text": "oh",
+      "file": "word-6872f0501a8b3871.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-68ff3cfff9cf7bc5",
+      "kind": "word",
+      "text": "it",
+      "file": "word-68ff3cfff9cf7bc5.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-6a6a482ff8dcc637",
+      "kind": "word",
+      "text": "no",
+      "file": "word-6a6a482ff8dcc637.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-6ffe721f30166bbb",
+      "kind": "word",
+      "text": "part",
+      "file": "word-6ffe721f30166bbb.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-8ca38fcb8ebc50a2",
+      "kind": "word",
+      "text": "an",
+      "file": "word-8ca38fcb8ebc50a2.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-8efff008033c6f6d",
+      "kind": "word",
+      "text": "it's",
+      "file": "word-8efff008033c6f6d.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-9fb5821e1425196e",
+      "kind": "word",
+      "text": "leg",
+      "file": "word-9fb5821e1425196e.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-a2c4a7b01ceaef57",
+      "kind": "word",
+      "text": "ha-ha",
+      "file": "word-a2c4a7b01ceaef57.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-a45593190f8635bd",
+      "kind": "word",
+      "text": "head",
+      "file": "word-a45593190f8635bd.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-a4fd502c4ec3c69c",
+      "kind": "word",
+      "text": "big",
+      "file": "word-a4fd502c4ec3c69c.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-a7cff2429a094194",
+      "kind": "word",
+      "text": "mouth",
+      "file": "word-a7cff2429a094194.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-b03f02593c0d8fba",
+      "kind": "word",
+      "text": "cool",
+      "file": "word-b03f02593c0d8fba.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-c48cf2931af9070b",
+      "kind": "word",
+      "text": "nose",
+      "file": "word-c48cf2931af9070b.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-cd239a17d893c3ea",
+      "kind": "word",
+      "text": "the",
+      "file": "word-cd239a17d893c3ea.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-d1754c7491e96796",
+      "kind": "word",
+      "text": "look",
+      "file": "word-d1754c7491e96796.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-d778dbc08d8d1598",
+      "kind": "word",
+      "text": "feet",
+      "file": "word-d778dbc08d8d1598.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-e1dad746b0885951",
+      "kind": "word",
+      "text": "arm",
+      "file": "word-e1dad746b0885951.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-eceef33bd6fe7fcb",
+      "kind": "word",
+      "text": "wow",
+      "file": "word-eceef33bd6fe7fcb.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-f6ffcfe02bb5b996",
+      "kind": "word",
+      "text": "yes",
+      "file": "word-f6ffcfe02bb5b996.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-fc6539d3fa02913c",
+      "kind": "word",
+      "text": "body",
+      "file": "word-fc6539d3fa02913c.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-fd91f020d1cb7fb1",
+      "kind": "word",
+      "text": "at",
+      "file": "word-fd91f020d1cb7fb1.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "word-02e31a93ff71ab3c",
+      "kind": "word",
+      "text": "mum",
+      "file": "word-02e31a93ff71ab3c.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-0362c4f7cb328a0e",
+      "kind": "word",
+      "text": "pencil",
+      "file": "word-0362c4f7cb328a0e.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-07632802f32451b7",
+      "kind": "word",
+      "text": "pencil-case",
+      "file": "word-07632802f32451b7.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-157fdfae543f39b0",
+      "kind": "word",
+      "text": "know",
+      "file": "word-157fdfae543f39b0.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-167d25b30fae5c78",
+      "kind": "word",
+      "text": "put",
+      "file": "word-167d25b30fae5c78.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-268c9ed6cd45651b",
+      "kind": "word",
+      "text": "ruler",
+      "file": "word-268c9ed6cd45651b.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-27f9eb2f668f713b",
+      "kind": "word",
+      "text": "long",
+      "file": "word-27f9eb2f668f713b.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-28900a8a12bfd5cc",
+      "kind": "word",
+      "text": "pen",
+      "file": "word-28900a8a12bfd5cc.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-298f87a4187b8fd3",
+      "kind": "word",
+      "text": "in",
+      "file": "word-298f87a4187b8fd3.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-3ab3c94303768ded",
+      "kind": "word",
+      "text": "schoolbag",
+      "file": "word-3ab3c94303768ded.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-484fed0e7566882f",
+      "kind": "word",
+      "text": "eraser",
+      "file": "word-484fed0e7566882f.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-4c763cd9802f847a",
+      "kind": "word",
+      "text": "boy",
+      "file": "word-4c763cd9802f847a.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-7beb88e2babfa26f",
+      "kind": "word",
+      "text": "book",
+      "file": "word-7beb88e2babfa26f.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-8974db57ac852d19",
+      "kind": "word",
+      "text": "thing",
+      "file": "word-8974db57ac852d19.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-a380f6f487437268",
+      "kind": "word",
+      "text": "panda",
+      "file": "word-a380f6f487437268.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-adce91ff0907ca0b",
+      "kind": "word",
+      "text": "crayon",
+      "file": "word-adce91ff0907ca0b.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-ae46bf4301618f08",
+      "kind": "word",
+      "text": "that",
+      "file": "word-ae46bf4301618f08.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-afcf2e3505126f09",
+      "kind": "word",
+      "text": "new",
+      "file": "word-afcf2e3505126f09.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-bbdb480ea6dcff4f",
+      "kind": "word",
+      "text": "I don't know.",
+      "file": "word-bbdb480ea6dcff4f.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-bf5d68e8b5badedd",
+      "kind": "word",
+      "text": "please",
+      "file": "word-bf5d68e8b5badedd.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-c4f538e1b371f4c7",
+      "kind": "word",
+      "text": "bag",
+      "file": "word-c4f538e1b371f4c7.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-ca240530e1aece39",
+      "kind": "word",
+      "text": "so",
+      "file": "word-ca240530e1aece39.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-cf33086cd04a014b",
+      "kind": "word",
+      "text": "desk",
+      "file": "word-cf33086cd04a014b.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-d5384bac17e4c2c2",
+      "kind": "word",
+      "text": "our",
+      "file": "word-d5384bac17e4c2c2.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-d778eddc87aaac82",
+      "kind": "word",
+      "text": "school",
+      "file": "word-d778eddc87aaac82.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-df3e07960cf61454",
+      "kind": "word",
+      "text": "room",
+      "file": "word-df3e07960cf61454.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-e61e20bf4cd21a95",
+      "kind": "word",
+      "text": "don't",
+      "file": "word-e61e20bf4cd21a95.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-fc94c52c8cfad4bf",
+      "kind": "word",
+      "text": "tidy",
+      "file": "word-fc94c52c8cfad4bf.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "word-07c6e67d931a2a39",
+      "kind": "word",
+      "text": "yellow",
+      "file": "word-07c6e67d931a2a39.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "word-0b5173b5a6e51aba",
+      "kind": "word",
+      "text": "green",
+      "file": "word-0b5173b5a6e51aba.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "word-0c12a01c8a352b37",
+      "kind": "word",
+      "text": "purple",
+      "file": "word-0c12a01c8a352b37.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "word-143412d56df6f61f",
+      "kind": "word",
+      "text": "brown",
+      "file": "word-143412d56df6f61f.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "word-20aeb2be8221a6b0",
+      "kind": "word",
+      "text": "what about",
+      "file": "word-20aeb2be8221a6b0.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "word-2a3ec3bd2ad01224",
+      "kind": "word",
+      "text": "else",
+      "file": "word-2a3ec3bd2ad01224.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "word-555aa9c905205574",
+      "kind": "word",
+      "text": "now",
+      "file": "word-555aa9c905205574.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "word-57dc95271bb86c80",
+      "kind": "word",
+      "text": "around",
+      "file": "word-57dc95271bb86c80.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "word-70929532552a6b75",
+      "kind": "word",
+      "text": "colour",
+      "file": "word-70929532552a6b75.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "word-7ee2c79a7fa70e4c",
+      "kind": "word",
+      "text": "black",
+      "file": "word-7ee2c79a7fa70e4c.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "word-83154ef4dfe12f08",
+      "kind": "word",
+      "text": "red",
+      "file": "word-83154ef4dfe12f08.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "word-99941f0995d5096b",
+      "kind": "word",
+      "text": "blue",
+      "file": "word-99941f0995d5096b.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "word-9bbb7ebf751878a7",
+      "kind": "word",
+      "text": "fun",
+      "file": "word-9bbb7ebf751878a7.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "word-a02ade1281deaf16",
+      "kind": "word",
+      "text": "pink",
+      "file": "word-a02ade1281deaf16.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "word-ac98a459d724a542",
+      "kind": "word",
+      "text": "make",
+      "file": "word-ac98a459d724a542.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "word-c91d0af48de669fb",
+      "kind": "word",
+      "text": "like",
+      "file": "word-c91d0af48de669fb.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "word-cd77ae776ea21076",
+      "kind": "word",
+      "text": "white",
+      "file": "word-cd77ae776ea21076.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "word-ced9fc228e22ecd3",
+      "kind": "word",
+      "text": "rainbow",
+      "file": "word-ced9fc228e22ecd3.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "word-d787fbfd5be44ac7",
+      "kind": "word",
+      "text": "right",
+      "file": "word-d787fbfd5be44ac7.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "word-dc0dc058cf2664a0",
+      "kind": "word",
+      "text": "about",
+      "file": "word-dc0dc058cf2664a0.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "word-eda8891b61b11742",
+      "kind": "word",
+      "text": "orange",
+      "file": "word-eda8891b61b11742.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "word-0309162ac80640c5",
+      "kind": "word",
+      "text": "dad",
+      "file": "word-0309162ac80640c5.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-06771603dbe0e28b",
+      "kind": "word",
+      "text": "six",
+      "file": "word-06771603dbe0e28b.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-070a3e70334427c3",
+      "kind": "word",
+      "text": "nine",
+      "file": "word-070a3e70334427c3.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-0ae656fd4e8bbe69",
+      "kind": "word",
+      "text": "count",
+      "file": "word-0ae656fd4e8bbe69.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-1bd1d24ceb7f5dc5",
+      "kind": "word",
+      "text": "seven",
+      "file": "word-1bd1d24ceb7f5dc5.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-1d234046c80c1b67",
+      "kind": "word",
+      "text": "one",
+      "file": "word-1d234046c80c1b67.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-28a319271581f165",
+      "kind": "word",
+      "text": "five",
+      "file": "word-28a319271581f165.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-2abc250356de3717",
+      "kind": "word",
+      "text": "guess",
+      "file": "word-2abc250356de3717.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-2be0c86b204b2b2a",
+      "kind": "word",
+      "text": "ten",
+      "file": "word-2be0c86b204b2b2a.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-2dc27d5cf3595211",
+      "kind": "word",
+      "text": "how old",
+      "file": "word-2dc27d5cf3595211.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-30962046d5aa2534",
+      "kind": "word",
+      "text": "how many",
+      "file": "word-30962046d5aa2534.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-3193addc48a7d48d",
+      "kind": "word",
+      "text": "share",
+      "file": "word-3193addc48a7d48d.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-3a46eda027e2c0b4",
+      "kind": "word",
+      "text": "cake",
+      "file": "word-3a46eda027e2c0b4.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-442383d26cc718d4",
+      "kind": "word",
+      "text": "eight",
+      "file": "word-442383d26cc718d4.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-45bfd9a84a9b6803",
+      "kind": "word",
+      "text": "birthday",
+      "file": "word-45bfd9a84a9b6803.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-483dc4bcb490d726",
+      "kind": "word",
+      "text": "here",
+      "file": "word-483dc4bcb490d726.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-484e2c6b393891b0",
+      "kind": "word",
+      "text": "heart",
+      "file": "word-484e2c6b393891b0.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-6baf721cd9a55a62",
+      "kind": "word",
+      "text": "great",
+      "file": "word-6baf721cd9a55a62.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-90aa76ac46624161",
+      "kind": "word",
+      "text": "three",
+      "file": "word-90aa76ac46624161.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-96dac68d8bd4472d",
+      "kind": "word",
+      "text": "four",
+      "file": "word-96dac68d8bd4472d.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-a01b5a3a5be2a2fc",
+      "kind": "word",
+      "text": "many",
+      "file": "word-a01b5a3a5be2a2fc.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-a2c40b6160607d2f",
+      "kind": "word",
+      "text": "ready",
+      "file": "word-a2c40b6160607d2f.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-adcbc2f980fa7e4e",
+      "kind": "word",
+      "text": "we",
+      "file": "word-adcbc2f980fa7e4e.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-b90b301622d72857",
+      "kind": "word",
+      "text": "you're",
+      "file": "word-b90b301622d72857.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-c1e1068fa96ca94f",
+      "kind": "word",
+      "text": "number",
+      "file": "word-c1e1068fa96ca94f.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-c5cb195d74937125",
+      "kind": "word",
+      "text": "happy",
+      "file": "word-c5cb195d74937125.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-ca4ca169b40fba64",
+      "kind": "word",
+      "text": "Here you are!",
+      "file": "word-ca4ca169b40fba64.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-d248b9eb6cc788f5",
+      "kind": "word",
+      "text": "candle",
+      "file": "word-d248b9eb6cc788f5.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-df8ee24ddde73379",
+      "kind": "word",
+      "text": "for",
+      "file": "word-df8ee24ddde73379.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-f218fcea89006a14",
+      "kind": "word",
+      "text": "old",
+      "file": "word-f218fcea89006a14.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-f5031fa88381be25",
+      "kind": "word",
+      "text": "balloon",
+      "file": "word-f5031fa88381be25.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "word-20cfba95cb6b4068",
+      "kind": "word",
+      "text": "cook",
+      "file": "word-20cfba95cb6b4068.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "word-2a9328ea5e0c3226",
+      "kind": "word",
+      "text": "yeah",
+      "file": "word-2a9328ea5e0c3226.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "word-31891f8b72ae773b",
+      "kind": "word",
+      "text": "father",
+      "file": "word-31891f8b72ae773b.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "word-33f08fb0edc84e9b",
+      "kind": "word",
+      "text": "PE",
+      "file": "word-33f08fb0edc84e9b.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "word-3803b5c6028cbf0a",
+      "kind": "word",
+      "text": "driver",
+      "file": "word-3803b5c6028cbf0a.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "word-478778dac11ce61a",
+      "kind": "word",
+      "text": "tall",
+      "file": "word-478778dac11ce61a.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "word-4f266a3adeac0708",
+      "kind": "word",
+      "text": "nurse",
+      "file": "word-4f266a3adeac0708.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "word-52df32cfcc33e342",
+      "kind": "word",
+      "text": "mother",
+      "file": "word-52df32cfcc33e342.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "word-56a1ca8ded9cd057",
+      "kind": "word",
+      "text": "baby",
+      "file": "word-56a1ca8ded9cd057.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "word-604700b6794dc284",
+      "kind": "word",
+      "text": "isn't",
+      "file": "word-604700b6794dc284.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "word-6118fdf724534f4f",
+      "kind": "word",
+      "text": "sister",
+      "file": "word-6118fdf724534f4f.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "word-62283b607f462271",
+      "kind": "word",
+      "text": "puppy",
+      "file": "word-62283b607f462271.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "word-68e9fdd267faf9eb",
+      "kind": "word",
+      "text": "her",
+      "file": "word-68e9fdd267faf9eb.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "word-75c758dd903b0298",
+      "kind": "word",
+      "text": "strong",
+      "file": "word-75c758dd903b0298.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "word-7feb18f6606fb9f2",
+      "kind": "word",
+      "text": "family",
+      "file": "word-7feb18f6606fb9f2.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "word-8bd816293cd01c56",
+      "kind": "word",
+      "text": "welcome",
+      "file": "word-8bd816293cd01c56.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "word-94c47c03b26e8af4",
+      "kind": "word",
+      "text": "teacher",
+      "file": "word-94c47c03b26e8af4.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "word-aa0fb37040cb6306",
+      "kind": "word",
+      "text": "beautiful",
+      "file": "word-aa0fb37040cb6306.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "word-af56734851061142",
+      "kind": "word",
+      "text": "love",
+      "file": "word-af56734851061142.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "word-d9876fce2de2f2f6",
+      "kind": "word",
+      "text": "grandfather",
+      "file": "word-d9876fce2de2f2f6.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "word-dbad7f2a0c0d5d73",
+      "kind": "word",
+      "text": "woof",
+      "file": "word-dbad7f2a0c0d5d73.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "word-ddb6eea5c14b3cd8",
+      "kind": "word",
+      "text": "doctor",
+      "file": "word-ddb6eea5c14b3cd8.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "word-df22cb89345e90fd",
+      "kind": "word",
+      "text": "brother",
+      "file": "word-df22cb89345e90fd.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "word-eab5587d55d439e1",
+      "kind": "word",
+      "text": "grandmother",
+      "file": "word-eab5587d55d439e1.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "training-0deed32d094adb2c",
+      "kind": "training",
+      "text": "Mia has a pen and a book.",
+      "file": "training-0deed32d094adb2c.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-11acc2d5ab364cde",
+      "kind": "training",
+      "text": "I thank my teacher for the book.",
+      "file": "training-11acc2d5ab364cde.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-1b59aaad1b79ab85",
+      "kind": "training",
+      "text": "I can see you near the door.",
+      "file": "training-1b59aaad1b79ab85.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-29676d9e5134080b",
+      "kind": "training",
+      "text": "Mia waves and says, “See you tomorrow.”",
+      "file": "training-29676d9e5134080b.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-311446e8bcb9938c",
+      "kind": "training",
+      "text": "I'm a student in Grade Three.",
+      "file": "training-311446e8bcb9938c.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-34232b70e2857fda",
+      "kind": "training",
+      "text": "Your drawing is very nice.",
+      "file": "training-34232b70e2857fda.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-38ac2b2c072be7c0",
+      "kind": "training",
+      "text": "How are you? I have a new book.",
+      "file": "training-38ac2b2c072be7c0.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-45d3c2d56d0b0994",
+      "kind": "training",
+      "text": "Mia says hello to her teacher.",
+      "file": "training-45d3c2d56d0b0994.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-540eb0340c53b963",
+      "kind": "training",
+      "text": "We say goodbye after school.",
+      "file": "training-540eb0340c53b963.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-581f7f3ea3350c31",
+      "kind": "training",
+      "text": "This is a good story.",
+      "file": "training-581f7f3ea3350c31.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-5a90045e401034a2",
+      "kind": "training",
+      "text": "A friendly greeting can start a happy conversation.",
+      "file": "training-5a90045e401034a2.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-5e10ae6b8e84720a",
+      "kind": "training",
+      "text": "Tom smiles and says, “Nice to meet you.” to Mia.",
+      "file": "training-5e10ae6b8e84720a.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-7633073a6bced7a2",
+      "kind": "training",
+      "text": "Nice to meet you.",
+      "file": "training-7633073a6bced7a2.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-901cf2df431c5adb",
+      "kind": "training",
+      "text": "Miss Li teaches us English.",
+      "file": "training-901cf2df431c5adb.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-95733c3f9014909d",
+      "kind": "training",
+      "text": "How do you go to school?",
+      "file": "training-95733c3f9014909d.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-993835117b1f7335",
+      "kind": "training",
+      "text": "I am a new student.",
+      "file": "training-993835117b1f7335.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-99514e95d2d091d0",
+      "kind": "training",
+      "text": "We play football in the afternoon.",
+      "file": "training-99514e95d2d091d0.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-9b8a73693785dbfb",
+      "kind": "training",
+      "text": "We will meet tomorrow morning.",
+      "file": "training-9b8a73693785dbfb.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-a3b58c33bb3abcc8",
+      "kind": "training",
+      "text": "Tom says hi at the school gate.",
+      "file": "training-a3b58c33bb3abcc8.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-a5fd2e743ca48e87",
+      "kind": "training",
+      "text": "Good morning! I am ready for class.",
+      "file": "training-a5fd2e743ca48e87.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-a818466045d4da97",
+      "kind": "training",
+      "text": "I like apples, too.",
+      "file": "training-a818466045d4da97.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-b5d0bb2e187b8f6a",
+      "kind": "training",
+      "text": "I walk to school with Mum.",
+      "file": "training-b5d0bb2e187b8f6a.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-c6011582760c8eb6",
+      "kind": "training",
+      "text": "The sun rises in the morning.",
+      "file": "training-c6011582760c8eb6.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-c71507baad181244",
+      "kind": "training",
+      "text": "I feel fine today.",
+      "file": "training-c71507baad181244.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-c85c478e7bd8c8da",
+      "kind": "training",
+      "text": "The boy says bye to his friend.",
+      "file": "training-c85c478e7bd8c8da.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-cab005188c73b120",
+      "kind": "training",
+      "text": "I can see a bird in the tree.",
+      "file": "training-cab005188c73b120.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-d03193fb562db220",
+      "kind": "training",
+      "text": "I am happy today.",
+      "file": "training-d03193fb562db220.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-d6d95d7ba34ca8a6",
+      "kind": "training",
+      "text": "You are my good friend.",
+      "file": "training-d6d95d7ba34ca8a6.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-dd0fb33954f52782",
+      "kind": "training",
+      "text": "Thanks. This gift is lovely.",
+      "file": "training-dd0fb33954f52782.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-dfea51f9cd5d3db2",
+      "kind": "training",
+      "text": "Good afternoon! We have music next.",
+      "file": "training-dfea51f9cd5d3db2.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "training-0d1ef2d125c2caaf",
+      "kind": "training",
+      "text": "The class will start at nine.",
+      "file": "training-0d1ef2d125c2caaf.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "training-28efc2dafa4978d1",
+      "kind": "training",
+      "text": "Let's play a game.",
+      "file": "training-28efc2dafa4978d1.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "training-2d133e4a8b0155a5",
+      "kind": "training",
+      "text": "Please let me help you.",
+      "file": "training-2d133e4a8b0155a5.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "training-2f1973a608e7027e",
+      "kind": "training",
+      "text": "She is my sister.",
+      "file": "training-2f1973a608e7027e.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "training-3f84ff22941683eb",
+      "kind": "training",
+      "text": "My name is Mia.",
+      "file": "training-3f84ff22941683eb.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "training-49dd992d93b51914",
+      "kind": "training",
+      "text": "This is my new pencil.",
+      "file": "training-49dd992d93b51914.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "training-526e86e5ce3490a5",
+      "kind": "training",
+      "text": "Ben is my best friend.",
+      "file": "training-526e86e5ce3490a5.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "training-584b4a5b16062a66",
+      "kind": "training",
+      "text": "She's a good singer.",
+      "file": "training-584b4a5b16062a66.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "training-5b5a306be915b15a",
+      "kind": "training",
+      "text": "OK, I will close the window.",
+      "file": "training-5b5a306be915b15a.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "training-67c43e692ec5564d",
+      "kind": "training",
+      "text": "The book is blue.",
+      "file": "training-67c43e692ec5564d.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "training-714497fa00a2f0f4",
+      "kind": "training",
+      "text": "He is my new friend.",
+      "file": "training-714497fa00a2f0f4.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "training-971d28f884fa3481",
+      "kind": "training",
+      "text": "The short form of “what is” is what's.",
+      "file": "training-971d28f884fa3481.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "training-979538409f7d17c7",
+      "kind": "training",
+      "text": "What is in your bag?",
+      "file": "training-979538409f7d17c7.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "training-9c1d31346663f707",
+      "kind": "training",
+      "text": "Please sit with us.",
+      "file": "training-9c1d31346663f707.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "training-a3c0731176e56b8a",
+      "kind": "training",
+      "text": "Is this your pencil?",
+      "file": "training-a3c0731176e56b8a.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "training-a74adff6d08748cb",
+      "kind": "training",
+      "text": "Mr Green teaches music.",
+      "file": "training-a74adff6d08748cb.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "training-c07240deb1842748",
+      "kind": "training",
+      "text": "My bag is blue.",
+      "file": "training-c07240deb1842748.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "training-ffceba837fd58f84",
+      "kind": "training",
+      "text": "He's my English teacher.",
+      "file": "training-ffceba837fd58f84.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "training-097f1152a62b4575",
+      "kind": "training",
+      "text": "The rabbit has a long ear.",
+      "file": "training-097f1152a62b4575.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-1a0ae15689b12919",
+      "kind": "training",
+      "text": "Raise your left arm.",
+      "file": "training-1a0ae15689b12919.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-2db97ab17320c558",
+      "kind": "training",
+      "text": "The funny joke makes Tom say “ha-ha”.",
+      "file": "training-2db97ab17320c558.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-2df421c5e4512067",
+      "kind": "training",
+      "text": "Please close your mouth and listen.",
+      "file": "training-2df421c5e4512067.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-2ff7fe533b1e3465",
+      "kind": "training",
+      "text": "No, the door is not open.",
+      "file": "training-2ff7fe533b1e3465.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-4046c383ce85fe1a",
+      "kind": "training",
+      "text": "Please give the ball to me.",
+      "file": "training-4046c383ce85fe1a.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-485ddd79f3b9ec6a",
+      "kind": "training",
+      "text": "Wash your face before breakfast.",
+      "file": "training-485ddd79f3b9ec6a.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-4974dc5a6792922b",
+      "kind": "training",
+      "text": "Please look at the blackboard.",
+      "file": "training-4974dc5a6792922b.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-4f9aaf45f88a5386",
+      "kind": "training",
+      "text": "The small cat sits by the door.",
+      "file": "training-4f9aaf45f88a5386.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-5623c95533ea4386",
+      "kind": "training",
+      "text": "Raise your right hand.",
+      "file": "training-5623c95533ea4386.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-5907b0ef50a5ab06",
+      "kind": "training",
+      "text": "Put the hat on your head.",
+      "file": "training-5907b0ef50a5ab06.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-5a9601004fb28085",
+      "kind": "training",
+      "text": "I can see two birds.",
+      "file": "training-5a9601004fb28085.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-6376e9a3daa204d0",
+      "kind": "training",
+      "text": "My feet are wet after the rain.",
+      "file": "training-6376e9a3daa204d0.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-65ff5c7c231910ed",
+      "kind": "training",
+      "text": "Mia has something in her left eye.",
+      "file": "training-65ff5c7c231910ed.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-794f584c42a33b5a",
+      "kind": "training",
+      "text": "Yes, I can help you.",
+      "file": "training-794f584c42a33b5a.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-796aaeb22698671a",
+      "kind": "training",
+      "text": "The elephant has big ears.",
+      "file": "training-796aaeb22698671a.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-88da288b08177cc8",
+      "kind": "training",
+      "text": "I have two pencils.",
+      "file": "training-88da288b08177cc8.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-91e67f82c2a2d60c",
+      "kind": "training",
+      "text": "Wow, your drawing is beautiful!",
+      "file": "training-91e67f82c2a2d60c.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-9658daeb869e0778",
+      "kind": "training",
+      "text": "The dog has a sore leg.",
+      "file": "training-9658daeb869e0778.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-9959a6cd1efb643e",
+      "kind": "training",
+      "text": "Your new shoes look cool.",
+      "file": "training-9959a6cd1efb643e.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-9abc2f31288c684a",
+      "kind": "training",
+      "text": "My left foot is cold.",
+      "file": "training-9abc2f31288c684a.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-9affc5d532f836e4",
+      "kind": "training",
+      "text": "It is a small red ball.",
+      "file": "training-9affc5d532f836e4.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-a9865f902690ba46",
+      "kind": "training",
+      "text": "This is an important part of my body.",
+      "file": "training-a9865f902690ba46.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-ab8a2f3256f794de",
+      "kind": "training",
+      "text": "The sun is bright today.",
+      "file": "training-ab8a2f3256f794de.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-af83a913773c57a7",
+      "kind": "training",
+      "text": "Please look at the picture.",
+      "file": "training-af83a913773c57a7.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-b66d47f0c7486c36",
+      "kind": "training",
+      "text": "The bird moves one wing.",
+      "file": "training-b66d47f0c7486c36.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-b9dbba020c7db57d",
+      "kind": "training",
+      "text": "It's a sunny day.",
+      "file": "training-b9dbba020c7db57d.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-bcc0c6b9f581c771",
+      "kind": "training",
+      "text": "We use a before a word beginning with a consonant sound.",
+      "file": "training-bcc0c6b9f581c771.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-c06e980df5aa2652",
+      "kind": "training",
+      "text": "Oh, I see a rainbow!",
+      "file": "training-c06e980df5aa2652.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-cc5b25e2a125c601",
+      "kind": "training",
+      "text": "We use an before a word beginning with a vowel sound.",
+      "file": "training-cc5b25e2a125c601.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-d4a8500ef7520d05",
+      "kind": "training",
+      "text": "The puppy has a black nose.",
+      "file": "training-d4a8500ef7520d05.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-e6ad4742a3583ac2",
+      "kind": "training",
+      "text": "A picture of a dog is on the wall.",
+      "file": "training-e6ad4742a3583ac2.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-eb56356dc7e794a2",
+      "kind": "training",
+      "text": "Mia is at home.",
+      "file": "training-eb56356dc7e794a2.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-ed89c5d77affe4d1",
+      "kind": "training",
+      "text": "My body has two arms and two legs.",
+      "file": "training-ed89c5d77affe4d1.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "training-037d7ae61d0c3d5a",
+      "kind": "training",
+      "text": "I know the answer.",
+      "file": "training-037d7ae61d0c3d5a.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-09c6df6be142950c",
+      "kind": "training",
+      "text": "I don't like cold water.",
+      "file": "training-09c6df6be142950c.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-26b3b83e50c4addd",
+      "kind": "training",
+      "text": "My mum makes breakfast.",
+      "file": "training-26b3b83e50c4addd.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-27c630c1a8d75f2f",
+      "kind": "training",
+      "text": "Please keep your desk tidy.",
+      "file": "training-27c630c1a8d75f2f.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-32924c8d24e0af06",
+      "kind": "training",
+      "text": "Measure the book with a ruler.",
+      "file": "training-32924c8d24e0af06.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-3c1bc8bec4b3ff6f",
+      "kind": "training",
+      "text": "What is this thing?",
+      "file": "training-3c1bc8bec4b3ff6f.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-509dcdb838dafbd5",
+      "kind": "training",
+      "text": "The bag is full of fruit.",
+      "file": "training-509dcdb838dafbd5.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-53d03c9d729a58c4",
+      "kind": "training",
+      "text": "When Mia is unsure, she says, “I don't know.”",
+      "file": "training-53d03c9d729a58c4.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-5d77bef8feed426b",
+      "kind": "training",
+      "text": "I go to school every morning.",
+      "file": "training-5d77bef8feed426b.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-5e0fb10223de2d62",
+      "kind": "training",
+      "text": "Draw a line with your pencil.",
+      "file": "training-5e0fb10223de2d62.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-73bcf2008d17cd25",
+      "kind": "training",
+      "text": "The pencil-case has three pencils.",
+      "file": "training-73bcf2008d17cd25.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-769abaecff3cfb75",
+      "kind": "training",
+      "text": "Please close the window.",
+      "file": "training-769abaecff3cfb75.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-76d7480385f91d2b",
+      "kind": "training",
+      "text": "The snake is very long.",
+      "file": "training-76d7480385f91d2b.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-7e3fc4b357c44d96",
+      "kind": "training",
+      "text": "Colour the sun with a yellow crayon.",
+      "file": "training-7e3fc4b357c44d96.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-81f5c8dd5c2d1e7a",
+      "kind": "training",
+      "text": "The pencil is in the box.",
+      "file": "training-81f5c8dd5c2d1e7a.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-867ec22e93767295",
+      "kind": "training",
+      "text": "The boy plays with a kite.",
+      "file": "training-867ec22e93767295.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-8ab2afcffa7c7071",
+      "kind": "training",
+      "text": "The box is so heavy.",
+      "file": "training-8ab2afcffa7c7071.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-a49e6611ae38538e",
+      "kind": "training",
+      "text": "The panda eats bamboo.",
+      "file": "training-a49e6611ae38538e.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-a93e0a6a985de5b0",
+      "kind": "training",
+      "text": "Use the eraser to clean the line.",
+      "file": "training-a93e0a6a985de5b0.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-af50a67b96578d1a",
+      "kind": "training",
+      "text": "The book is on the desk.",
+      "file": "training-af50a67b96578d1a.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-b88876f09e233e8c",
+      "kind": "training",
+      "text": "This book has many pictures.",
+      "file": "training-b88876f09e233e8c.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-cd8eb112401fa7e2",
+      "kind": "training",
+      "text": "This is our English teacher.",
+      "file": "training-cd8eb112401fa7e2.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-cff26b62fa0b0b40",
+      "kind": "training",
+      "text": "Write your name with a pen.",
+      "file": "training-cff26b62fa0b0b40.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-da4f0207b7616f62",
+      "kind": "training",
+      "text": "The room has two windows.",
+      "file": "training-da4f0207b7616f62.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-e4126592f1d9fe83",
+      "kind": "training",
+      "text": "Please put the bag on the desk.",
+      "file": "training-e4126592f1d9fe83.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-ec03a1545bf107cf",
+      "kind": "training",
+      "text": "That is my new teacher.",
+      "file": "training-ec03a1545bf107cf.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-fbd81883b88b6cc0",
+      "kind": "training",
+      "text": "I have a new pencil.",
+      "file": "training-fbd81883b88b6cc0.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-fc948dc360fa8249",
+      "kind": "training",
+      "text": "My schoolbag is heavy today.",
+      "file": "training-fc948dc360fa8249.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "training-020c05e5d15f9a7c",
+      "kind": "training",
+      "text": "The snow is white.",
+      "file": "training-020c05e5d15f9a7c.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "training-0b81797662da5ccd",
+      "kind": "training",
+      "text": "Your answer is right.",
+      "file": "training-0b81797662da5ccd.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "training-10abc80d2300aa48",
+      "kind": "training",
+      "text": "The bear has brown fur.",
+      "file": "training-10abc80d2300aa48.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "training-1bb1378cde1f1e43",
+      "kind": "training",
+      "text": "What else can you see?",
+      "file": "training-1bb1378cde1f1e43.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "training-267e220dd9e75dce",
+      "kind": "training",
+      "text": "The children sit around the table.",
+      "file": "training-267e220dd9e75dce.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "training-2898ead5eda3d0f0",
+      "kind": "training",
+      "text": "This book is about animals.",
+      "file": "training-2898ead5eda3d0f0.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "training-56f7a88d4b2838b5",
+      "kind": "training",
+      "text": "I like red apples.",
+      "file": "training-56f7a88d4b2838b5.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "training-62b3fcfe85c42b33",
+      "kind": "training",
+      "text": "We can make a rainbow with paint.",
+      "file": "training-62b3fcfe85c42b33.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "training-637c23352a4bd353",
+      "kind": "training",
+      "text": "The flower is purple.",
+      "file": "training-637c23352a4bd353.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "training-6bdef491d0414b1f",
+      "kind": "training",
+      "text": "Mia paints an orange sunset.",
+      "file": "training-6bdef491d0414b1f.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "training-8071d8b9adca4383",
+      "kind": "training",
+      "text": "The leaves are green.",
+      "file": "training-8071d8b9adca4383.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "training-8a651c3b0cf87507",
+      "kind": "training",
+      "text": "Mia picks a pink flower.",
+      "file": "training-8a651c3b0cf87507.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "training-902f56d527bb358f",
+      "kind": "training",
+      "text": "My favourite colour is blue.",
+      "file": "training-902f56d527bb358f.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "training-91b298b442596c76",
+      "kind": "training",
+      "text": "A rainbow appears after the rain.",
+      "file": "training-91b298b442596c76.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "training-b4de35272538f191",
+      "kind": "training",
+      "text": "The apple is red.",
+      "file": "training-b4de35272538f191.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "training-be84b144ea30226f",
+      "kind": "training",
+      "text": "I like blue. What about you?",
+      "file": "training-be84b144ea30226f.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "training-c3503390d81a38dc",
+      "kind": "training",
+      "text": "The sun looks yellow.",
+      "file": "training-c3503390d81a38dc.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "training-c8e1165611285ba6",
+      "kind": "training",
+      "text": "The cat is black.",
+      "file": "training-c8e1165611285ba6.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "training-de88d4e4355b6716",
+      "kind": "training",
+      "text": "We are in class now.",
+      "file": "training-de88d4e4355b6716.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "training-eebf8e62aa79586e",
+      "kind": "training",
+      "text": "The sky is blue.",
+      "file": "training-eebf8e62aa79586e.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "training-f42b1bae169c3828",
+      "kind": "training",
+      "text": "The game is very fun.",
+      "file": "training-f42b1bae169c3828.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "training-0871bcbacf3d4070",
+      "kind": "training",
+      "text": "We are ready for the party.",
+      "file": "training-0871bcbacf3d4070.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-15d06a40a6e847a2",
+      "kind": "training",
+      "text": "The table has four legs.",
+      "file": "training-15d06a40a6e847a2.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-2647e035849f3281",
+      "kind": "training",
+      "text": "Mia gives Tom a pencil: “Here you are!”",
+      "file": "training-2647e035849f3281.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-2f8de0897c93705c",
+      "kind": "training",
+      "text": "The wall is very old.",
+      "file": "training-2f8de0897c93705c.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-3ab597c5f309e041",
+      "kind": "training",
+      "text": "There are five fingers on one hand.",
+      "file": "training-3ab597c5f309e041.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-3c94c6de383c8c30",
+      "kind": "training",
+      "text": "There are nine candles.",
+      "file": "training-3c94c6de383c8c30.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-451a2e068a5533d4",
+      "kind": "training",
+      "text": "You're my good friend.",
+      "file": "training-451a2e068a5533d4.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-4760f7b1fe6e0afa",
+      "kind": "training",
+      "text": "A rainbow has seven colours.",
+      "file": "training-4760f7b1fe6e0afa.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-5576e425241fac8d",
+      "kind": "training",
+      "text": "There are many stars in the sky.",
+      "file": "training-5576e425241fac8d.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-5cddfc5c9ba14ef7",
+      "kind": "training",
+      "text": "My dad drives me to school.",
+      "file": "training-5cddfc5c9ba14ef7.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-69285d195e860af1",
+      "kind": "training",
+      "text": "The cat has three kittens.",
+      "file": "training-69285d195e860af1.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-7106f05ff86ce836",
+      "kind": "training",
+      "text": "What number comes after six?",
+      "file": "training-7106f05ff86ce836.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-7824109f3d0db986",
+      "kind": "training",
+      "text": "How many apples are in the basket?",
+      "file": "training-7824109f3d0db986.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-785e085a0bb34d7f",
+      "kind": "training",
+      "text": "How old are you?",
+      "file": "training-785e085a0bb34d7f.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-79c97124ff6131a7",
+      "kind": "training",
+      "text": "Please share the crayons.",
+      "file": "training-79c97124ff6131a7.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-7bb418db0afb4997",
+      "kind": "training",
+      "text": "We are good friends.",
+      "file": "training-7bb418db0afb4997.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-7cb96756e34bcb17",
+      "kind": "training",
+      "text": "The red balloon floats up.",
+      "file": "training-7cb96756e34bcb17.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-889e622823a73f1e",
+      "kind": "training",
+      "text": "Today is Mia's birthday.",
+      "file": "training-889e622823a73f1e.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-950e17965b7a2571",
+      "kind": "training",
+      "text": "Your picture is great.",
+      "file": "training-950e17965b7a2571.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-a666974651a182ca",
+      "kind": "training",
+      "text": "A candle is on the cake.",
+      "file": "training-a666974651a182ca.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-abbe39def1c5dc10",
+      "kind": "training",
+      "text": "Let's count from one to ten.",
+      "file": "training-abbe39def1c5dc10.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-b39304895a552513",
+      "kind": "training",
+      "text": "The spider has eight legs.",
+      "file": "training-b39304895a552513.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-b4416bd6c32a0ce9",
+      "kind": "training",
+      "text": "Please sit here.",
+      "file": "training-b4416bd6c32a0ce9.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-b74bffd67a638f20",
+      "kind": "training",
+      "text": "The card has a red heart.",
+      "file": "training-b74bffd67a638f20.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-bfb923f9df1bbb03",
+      "kind": "training",
+      "text": "The cake smells sweet.",
+      "file": "training-bfb923f9df1bbb03.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-c9d2117f4f14cec8",
+      "kind": "training",
+      "text": "I have one red ball.",
+      "file": "training-c9d2117f4f14cec8.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-d39a38eabc20700f",
+      "kind": "training",
+      "text": "I can count to ten.",
+      "file": "training-d39a38eabc20700f.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-dfe617172107d245",
+      "kind": "training",
+      "text": "Can you guess the number?",
+      "file": "training-dfe617172107d245.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-e17e1a1d3f900ca5",
+      "kind": "training",
+      "text": "This cake is for you.",
+      "file": "training-e17e1a1d3f900ca5.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-ef2892e437996442",
+      "kind": "training",
+      "text": "Mia feels happy today.",
+      "file": "training-ef2892e437996442.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-f4255244244d04b3",
+      "kind": "training",
+      "text": "The clock shows six o'clock.",
+      "file": "training-f4255244244d04b3.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "training-0268c8a9642456e7",
+      "kind": "training",
+      "text": "My brother plays football.",
+      "file": "training-0268c8a9642456e7.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "training-042fd00ae9d0bda5",
+      "kind": "training",
+      "text": "The baby is sleeping.",
+      "file": "training-042fd00ae9d0bda5.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "training-06a8453c3851335c",
+      "kind": "training",
+      "text": "My mother reads with me.",
+      "file": "training-06a8453c3851335c.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "training-0a6f84070bf8cbec",
+      "kind": "training",
+      "text": "The bus driver stops the bus.",
+      "file": "training-0a6f84070bf8cbec.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "training-14f61abbeffbf543",
+      "kind": "training",
+      "text": "My grandfather tells funny stories.",
+      "file": "training-14f61abbeffbf543.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "training-20ed26208e774da8",
+      "kind": "training",
+      "text": "The cat isn't hungry.",
+      "file": "training-20ed26208e774da8.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "training-249362c30ea0fd3e",
+      "kind": "training",
+      "text": "My dad works as a cook.",
+      "file": "training-249362c30ea0fd3e.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "training-264957663f69281a",
+      "kind": "training",
+      "text": "Our teacher reads to us.",
+      "file": "training-264957663f69281a.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "training-290b602e36535b58",
+      "kind": "training",
+      "text": "My grandmother bakes bread.",
+      "file": "training-290b602e36535b58.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "training-5ee4efdd0bc6f4c6",
+      "kind": "training",
+      "text": "The dog says “woof”.",
+      "file": "training-5ee4efdd0bc6f4c6.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "training-76e88621f776af49",
+      "kind": "training",
+      "text": "Her coat is on the chair.",
+      "file": "training-76e88621f776af49.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "training-8d3a4efcaa2491b8",
+      "kind": "training",
+      "text": "My sister sings well.",
+      "file": "training-8d3a4efcaa2491b8.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "training-9306b4de5466c674",
+      "kind": "training",
+      "text": "We run in PE class.",
+      "file": "training-9306b4de5466c674.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "training-a2621f883fe493da",
+      "kind": "training",
+      "text": "The garden is beautiful.",
+      "file": "training-a2621f883fe493da.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "training-ad7da813960d8514",
+      "kind": "training",
+      "text": "A puppy plays in the garden.",
+      "file": "training-ad7da813960d8514.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "training-b81141b8b6765d6b",
+      "kind": "training",
+      "text": "My family has five people.",
+      "file": "training-b81141b8b6765d6b.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "training-c7635e05d296fc7c",
+      "kind": "training",
+      "text": "The tree is very tall.",
+      "file": "training-c7635e05d296fc7c.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "training-d0c3e73004932a5f",
+      "kind": "training",
+      "text": "The nurse works in a hospital.",
+      "file": "training-d0c3e73004932a5f.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "training-d43e6f28f85de08d",
+      "kind": "training",
+      "text": "The doctor helps sick people.",
+      "file": "training-d43e6f28f85de08d.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "training-d9432a3ebc14f912",
+      "kind": "training",
+      "text": "My father cooks dinner.",
+      "file": "training-d9432a3ebc14f912.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "training-de67a11ac56f75b9",
+      "kind": "training",
+      "text": "I love my family.",
+      "file": "training-de67a11ac56f75b9.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "training-f8b61d00a59e0a0f",
+      "kind": "training",
+      "text": "The horse is strong.",
+      "file": "training-f8b61d00a59e0a0f.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "training-f9a1842c2b79924c",
+      "kind": "training",
+      "text": "We say welcome to our new friend.",
+      "file": "training-f9a1842c2b79924c.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "training-fe0705771661f599",
+      "kind": "training",
+      "text": "“yeah,” Mia says with a smile.",
+      "file": "training-fe0705771661f599.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "acceptance-1735dca90989d19b",
+      "kind": "acceptance",
+      "text": "We see our teacher every day.",
+      "file": "acceptance-1735dca90989d19b.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-1ec66e293d6e86ee",
+      "kind": "acceptance",
+      "text": "Mia can sing, too.",
+      "file": "acceptance-1ec66e293d6e86ee.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-2600e4557821b9f2",
+      "kind": "acceptance",
+      "text": "I'm happy to see you.",
+      "file": "acceptance-2600e4557821b9f2.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-26d098d27d903216",
+      "kind": "acceptance",
+      "text": "The class says, “Good morning!”",
+      "file": "acceptance-26d098d27d903216.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-2858fcfb40ff05d8",
+      "kind": "acceptance",
+      "text": "Mia asks her friend, “How are you?”",
+      "file": "acceptance-2858fcfb40ff05d8.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-2b1cea2bd7cce813",
+      "kind": "acceptance",
+      "text": "I like English songs.",
+      "file": "acceptance-2b1cea2bd7cce813.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-4768319dbd4f541b",
+      "kind": "acceptance",
+      "text": "The school trip is tomorrow.",
+      "file": "acceptance-4768319dbd4f541b.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-47f998405082e239",
+      "kind": "acceptance",
+      "text": "The class reads stories every afternoon.",
+      "file": "acceptance-47f998405082e239.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-4b6831a8a5aa6632",
+      "kind": "acceptance",
+      "text": "Mia is fine after a good sleep.",
+      "file": "acceptance-4b6831a8a5aa6632.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-4ca8353305c73eea",
+      "kind": "acceptance",
+      "text": "The child smiles and says hello to the new friend.",
+      "file": "acceptance-4ca8353305c73eea.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-5166dd4860e28fda",
+      "kind": "acceptance",
+      "text": "Tom likes apples and bananas.",
+      "file": "acceptance-5166dd4860e28fda.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-5b5ea2b4c50b1a1b",
+      "kind": "acceptance",
+      "text": "We meet our new teacher today.",
+      "file": "acceptance-5b5ea2b4c50b1a1b.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-65c4fcda6dbbbfb0",
+      "kind": "acceptance",
+      "text": "This card is for you.",
+      "file": "acceptance-65c4fcda6dbbbfb0.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-68dd98ddcc255f3b",
+      "kind": "acceptance",
+      "text": "We thank our parents for the meal.",
+      "file": "acceptance-68dd98ddcc255f3b.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-6bfa6ef79bc12ef3",
+      "kind": "acceptance",
+      "text": "It is a good day for a picnic.",
+      "file": "acceptance-6bfa6ef79bc12ef3.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-7489b31f3f227383",
+      "kind": "acceptance",
+      "text": "Thanks. for helping me carry the books.",
+      "file": "acceptance-7489b31f3f227383.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-7cecb985d4ff94f0",
+      "kind": "acceptance",
+      "text": "The teacher greets the visitors: “Good afternoon!”",
+      "file": "acceptance-7cecb985d4ff94f0.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-968dc5d898434fe3",
+      "kind": "acceptance",
+      "text": "Hi, Mia! How are you?",
+      "file": "acceptance-968dc5d898434fe3.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-9c67e3230a656a28",
+      "kind": "acceptance",
+      "text": "How are you today?",
+      "file": "acceptance-9c67e3230a656a28.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-a05690a2a0a368fd",
+      "kind": "acceptance",
+      "text": "Mia waves goodbye at the bus stop.",
+      "file": "acceptance-a05690a2a0a368fd.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-a93d6ad5ce2e123c",
+      "kind": "acceptance",
+      "text": "They are in the classroom.",
+      "file": "acceptance-a93d6ad5ce2e123c.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-bcedd0828e2db1ab",
+      "kind": "acceptance",
+      "text": "Bye, see you tomorrow!",
+      "file": "acceptance-bcedd0828e2db1ab.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-bf314b33bfd31893",
+      "kind": "acceptance",
+      "text": "We had a nice time at the zoo.",
+      "file": "acceptance-bf314b33bfd31893.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-c6395e923f234b06",
+      "kind": "acceptance",
+      "text": "We read together every morning.",
+      "file": "acceptance-c6395e923f234b06.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-d222b6ee7240c0a5",
+      "kind": "acceptance",
+      "text": "We say good morning to Miss Wang.",
+      "file": "acceptance-d222b6ee7240c0a5.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-d76382ddc6ecf004",
+      "kind": "acceptance",
+      "text": "The note on the desk says, “See you tomorrow.”",
+      "file": "acceptance-d76382ddc6ecf004.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-d9a79c70d28d1262",
+      "kind": "acceptance",
+      "text": "Please give the pencil to Mia.",
+      "file": "acceptance-d9a79c70d28d1262.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-da3948a056bc9e21",
+      "kind": "acceptance",
+      "text": "I am ready for class.",
+      "file": "acceptance-da3948a056bc9e21.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-e4b8c7732d5b0dbb",
+      "kind": "acceptance",
+      "text": "At the party, Ben says, “Nice to meet you.”",
+      "file": "acceptance-e4b8c7732d5b0dbb.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-fec225fbfad56c03",
+      "kind": "acceptance",
+      "text": "Mia waves and gives her teacher a warm greeting.",
+      "file": "acceptance-fec225fbfad56c03.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "acceptance-1016551886f00c8c",
+      "kind": "acceptance",
+      "text": "A good friend shares and helps.",
+      "file": "acceptance-1016551886f00c8c.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "acceptance-285e908edfce711c",
+      "kind": "acceptance",
+      "text": "We call our teacher “Mr”.",
+      "file": "acceptance-285e908edfce711c.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "acceptance-2d3fa68cebc3369f",
+      "kind": "acceptance",
+      "text": "What time is it now?",
+      "file": "acceptance-2d3fa68cebc3369f.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "acceptance-342dd6adecf5c8e8",
+      "kind": "acceptance",
+      "text": "This is my red bag.",
+      "file": "acceptance-342dd6adecf5c8e8.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "acceptance-435635183ccf1101",
+      "kind": "acceptance",
+      "text": "This is our classroom.",
+      "file": "acceptance-435635183ccf1101.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "acceptance-495621da9c0b9e3a",
+      "kind": "acceptance",
+      "text": "Let the children play outside.",
+      "file": "acceptance-495621da9c0b9e3a.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "acceptance-49ee5339e260f486",
+      "kind": "acceptance",
+      "text": "Start the game when you are ready.",
+      "file": "acceptance-49ee5339e260f486.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "acceptance-4c0b27ac2465320f",
+      "kind": "acceptance",
+      "text": "He likes football.",
+      "file": "acceptance-4c0b27ac2465320f.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "acceptance-5c4493d11ac6e2b5",
+      "kind": "acceptance",
+      "text": "She's my new friend.",
+      "file": "acceptance-5c4493d11ac6e2b5.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "acceptance-66aa9184d1fa60c4",
+      "kind": "acceptance",
+      "text": "Please write your name on the card.",
+      "file": "acceptance-66aa9184d1fa60c4.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "acceptance-6d2337301658ab7b",
+      "kind": "acceptance",
+      "text": "The teacher says OK to our plan.",
+      "file": "acceptance-6d2337301658ab7b.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "acceptance-7741aab2a636aab2",
+      "kind": "acceptance",
+      "text": "Mia asks, “what's in the box?”",
+      "file": "acceptance-7741aab2a636aab2.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "acceptance-cb5e2661a3801e56",
+      "kind": "acceptance",
+      "text": "Let's clean the classroom together.",
+      "file": "acceptance-cb5e2661a3801e56.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "acceptance-d27a8b67061f7931",
+      "kind": "acceptance",
+      "text": "He's a happy boy.",
+      "file": "acceptance-d27a8b67061f7931.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "acceptance-d4abb567740727ec",
+      "kind": "acceptance",
+      "text": "Please write your name here.",
+      "file": "acceptance-d4abb567740727ec.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "acceptance-db90a9fa9875e917",
+      "kind": "acceptance",
+      "text": "The teacher reads a story to us.",
+      "file": "acceptance-db90a9fa9875e917.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "acceptance-e0d5142c6c2c71e7",
+      "kind": "acceptance",
+      "text": "She has a red bag.",
+      "file": "acceptance-e0d5142c6c2c71e7.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "acceptance-ea0ca10bca4b86d6",
+      "kind": "acceptance",
+      "text": "This is my favourite book.",
+      "file": "acceptance-ea0ca10bca4b86d6.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "acceptance-090d70e382f49ba1",
+      "kind": "acceptance",
+      "text": "The baby moves his feet.",
+      "file": "acceptance-090d70e382f49ba1.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-0b78c71cce736658",
+      "kind": "acceptance",
+      "text": "Please close the door.",
+      "file": "acceptance-0b78c71cce736658.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-1176fc97d000bfcf",
+      "kind": "acceptance",
+      "text": "Touch your nose gently.",
+      "file": "acceptance-1176fc97d000bfcf.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-131ef81845fec293",
+      "kind": "acceptance",
+      "text": "The cat has two ears.",
+      "file": "acceptance-131ef81845fec293.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-184f45e0d6e8eae4",
+      "kind": "acceptance",
+      "text": "Mia hears a song with one ear.",
+      "file": "acceptance-184f45e0d6e8eae4.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-3128c04d296d76ca",
+      "kind": "acceptance",
+      "text": "We look at the picture.",
+      "file": "acceptance-3128c04d296d76ca.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-3d4c675b1e885783",
+      "kind": "acceptance",
+      "text": "The baby opens her mouth.",
+      "file": "acceptance-3d4c675b1e885783.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-3d841babc37f5ef0",
+      "kind": "acceptance",
+      "text": "It's time for lunch.",
+      "file": "acceptance-3d841babc37f5ef0.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-4e79f897f3a4732b",
+      "kind": "acceptance",
+      "text": "The bird has a bright eye.",
+      "file": "acceptance-4e79f897f3a4732b.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-506c8efef4994843",
+      "kind": "acceptance",
+      "text": "The name of the school is on the gate.",
+      "file": "acceptance-506c8efef4994843.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-5358b5bd1ad73307",
+      "kind": "acceptance",
+      "text": "It is not my pencil.",
+      "file": "acceptance-5358b5bd1ad73307.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-553e73251ac5caa6",
+      "kind": "acceptance",
+      "text": "Can you see me behind the tree?",
+      "file": "acceptance-553e73251ac5caa6.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-74aca157cda3bcdb",
+      "kind": "acceptance",
+      "text": "No, I do not want a sweet.",
+      "file": "acceptance-74aca157cda3bcdb.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-7d367deda3be1424",
+      "kind": "acceptance",
+      "text": "The baby waves one arm.",
+      "file": "acceptance-7d367deda3be1424.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-8186ef8d6e1d21c8",
+      "kind": "acceptance",
+      "text": "A is used before singular nouns beginning with a consonant sound.",
+      "file": "acceptance-8186ef8d6e1d21c8.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-8ca2e1230ea08c98",
+      "kind": "acceptance",
+      "text": "The ball touches his foot.",
+      "file": "acceptance-8ca2e1230ea08c98.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-8df52dd6389cc70e",
+      "kind": "acceptance",
+      "text": "She kicks the ball with her right leg.",
+      "file": "acceptance-8df52dd6389cc70e.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-92714f4478343c74",
+      "kind": "acceptance",
+      "text": "Mia nods her head.",
+      "file": "acceptance-92714f4478343c74.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-95b1be1fb0f75184",
+      "kind": "acceptance",
+      "text": "An is used before singular nouns beginning with a vowel sound.",
+      "file": "acceptance-95b1be1fb0f75184.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-9e2b5603bb576f2b",
+      "kind": "acceptance",
+      "text": "That robot is really cool.",
+      "file": "acceptance-9e2b5603bb576f2b.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-a67233df6d153251",
+      "kind": "acceptance",
+      "text": "Wow, the robot can walk!",
+      "file": "acceptance-a67233df6d153251.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-afc2bbd7d395d175",
+      "kind": "acceptance",
+      "text": "Each part of the picture has a colour.",
+      "file": "acceptance-afc2bbd7d395d175.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-b22b617304c447b6",
+      "kind": "acceptance",
+      "text": "Yes, the answer is correct.",
+      "file": "acceptance-b22b617304c447b6.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-b32b60ffca49e6e5",
+      "kind": "acceptance",
+      "text": "This shirt is too small for me.",
+      "file": "acceptance-b32b60ffca49e6e5.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-b7ef481341b5c5d9",
+      "kind": "acceptance",
+      "text": "The box is too big to carry.",
+      "file": "acceptance-b7ef481341b5c5d9.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-bbf45bebbb2b2fff",
+      "kind": "acceptance",
+      "text": "A butterfly has a colourful wing.",
+      "file": "acceptance-bbf45bebbb2b2fff.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-cd381a126953ca2c",
+      "kind": "acceptance",
+      "text": "A smile is on Mia's face.",
+      "file": "acceptance-cd381a126953ca2c.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-cf41be80c90c6cd5",
+      "kind": "acceptance",
+      "text": "The class laughs, “ha-ha!”",
+      "file": "acceptance-cf41be80c90c6cd5.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-db149a45b86a6fbb",
+      "kind": "acceptance",
+      "text": "We have a new teacher.",
+      "file": "acceptance-db149a45b86a6fbb.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-e01a8ff46e315e73",
+      "kind": "acceptance",
+      "text": "Oh, the box is empty.",
+      "file": "acceptance-e01a8ff46e315e73.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-e4c3b9951d3a4098",
+      "kind": "acceptance",
+      "text": "Look at the bird in the tree.",
+      "file": "acceptance-e4c3b9951d3a4098.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-e50fc6ea16ff3894",
+      "kind": "acceptance",
+      "text": "Please wash your hand.",
+      "file": "acceptance-e50fc6ea16ff3894.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-f4d1e4941c3200c1",
+      "kind": "acceptance",
+      "text": "Mia is at the gate.",
+      "file": "acceptance-f4d1e4941c3200c1.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-f587130bb802892c",
+      "kind": "acceptance",
+      "text": "Exercise keeps your body strong.",
+      "file": "acceptance-f587130bb802892c.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "acceptance-031c920baa511f86",
+      "kind": "acceptance",
+      "text": "A boy opens the door.",
+      "file": "acceptance-031c920baa511f86.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-0392dd03d6e4bd83",
+      "kind": "acceptance",
+      "text": "The answer is not clear, so Tom says, “I don't know.”",
+      "file": "acceptance-0392dd03d6e4bd83.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-04e95c0f0f4fe338",
+      "kind": "acceptance",
+      "text": "Please give me the ruler.",
+      "file": "acceptance-04e95c0f0f4fe338.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-0975e5727e7e133f",
+      "kind": "acceptance",
+      "text": "Mia sits at her desk.",
+      "file": "acceptance-0975e5727e7e133f.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-0c07665b252b6cc4",
+      "kind": "acceptance",
+      "text": "Put the books in your schoolbag.",
+      "file": "acceptance-0c07665b252b6cc4.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-12777f7e37f50165",
+      "kind": "acceptance",
+      "text": "The blue pen is on the desk.",
+      "file": "acceptance-12777f7e37f50165.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-19bd2d14dccfd72f",
+      "kind": "acceptance",
+      "text": "Please look at that picture.",
+      "file": "acceptance-19bd2d14dccfd72f.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-1d03fcbdcd00cb4f",
+      "kind": "acceptance",
+      "text": "Put your books in the schoolbag.",
+      "file": "acceptance-1d03fcbdcd00cb4f.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-3c857d657f8df5c5",
+      "kind": "acceptance",
+      "text": "Mia helps mum clean the room.",
+      "file": "acceptance-3c857d657f8df5c5.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-3ce933f201b5dd44",
+      "kind": "acceptance",
+      "text": "A panda is sleeping in the tree.",
+      "file": "acceptance-3ce933f201b5dd44.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-4cb617758b7f8730",
+      "kind": "acceptance",
+      "text": "Do you know the teacher's name?",
+      "file": "acceptance-4cb617758b7f8730.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-5e1da5b066475887",
+      "kind": "acceptance",
+      "text": "Put your school thing in the bag.",
+      "file": "acceptance-5e1da5b066475887.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-5e97d55784ecbdd7",
+      "kind": "acceptance",
+      "text": "We don't play in the street.",
+      "file": "acceptance-5e97d55784ecbdd7.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-608da548aa709a7d",
+      "kind": "acceptance",
+      "text": "Our school has a big playground.",
+      "file": "acceptance-608da548aa709a7d.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-7fb83fc536f02179",
+      "kind": "acceptance",
+      "text": "Mia reads a book after dinner.",
+      "file": "acceptance-7fb83fc536f02179.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-856e652f0437e3b4",
+      "kind": "acceptance",
+      "text": "Our classroom has new desks.",
+      "file": "acceptance-856e652f0437e3b4.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-8bfd5ee19282b021",
+      "kind": "acceptance",
+      "text": "This ruler is long.",
+      "file": "acceptance-8bfd5ee19282b021.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-8e9aa15916595b9a",
+      "kind": "acceptance",
+      "text": "The pink eraser is mine.",
+      "file": "acceptance-8e9aa15916595b9a.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-94e46b3bfd81b742",
+      "kind": "acceptance",
+      "text": "The red crayon is under the desk.",
+      "file": "acceptance-94e46b3bfd81b742.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-a2cff7483115c6a4",
+      "kind": "acceptance",
+      "text": "Mia sharpens her pencil.",
+      "file": "acceptance-a2cff7483115c6a4.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-ad3f4abab6b41d78",
+      "kind": "acceptance",
+      "text": "Mia closes her pencil-case.",
+      "file": "acceptance-ad3f4abab6b41d78.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-db0a698ed1bdca91",
+      "kind": "acceptance",
+      "text": "Put the ruler in your pencil-case.",
+      "file": "acceptance-db0a698ed1bdca91.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-e17db8a57c3a6ae8",
+      "kind": "acceptance",
+      "text": "Mia sits in the classroom.",
+      "file": "acceptance-e17db8a57c3a6ae8.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-e5cbb2f33093af5d",
+      "kind": "acceptance",
+      "text": "Put the ball in your bag.",
+      "file": "acceptance-e5cbb2f33093af5d.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-e6b80ff68d83e45f",
+      "kind": "acceptance",
+      "text": "Please keep the room quiet.",
+      "file": "acceptance-e6b80ff68d83e45f.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-e91d52a6da26ff86",
+      "kind": "acceptance",
+      "text": "Our classroom is clean.",
+      "file": "acceptance-e91d52a6da26ff86.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-f2bf5544a2dc18e5",
+      "kind": "acceptance",
+      "text": "Mia is so happy today.",
+      "file": "acceptance-f2bf5544a2dc18e5.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-f9fbb4fe9a87b388",
+      "kind": "acceptance",
+      "text": "We keep the classroom tidy after school.",
+      "file": "acceptance-f9fbb4fe9a87b388.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "acceptance-01dd620938ab8c2e",
+      "kind": "acceptance",
+      "text": "The teacher writes with a black pen.",
+      "file": "acceptance-01dd620938ab8c2e.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "acceptance-075a71d48d78775f",
+      "kind": "acceptance",
+      "text": "The blue pen is on the right side.",
+      "file": "acceptance-075a71d48d78775f.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "acceptance-081f03680e00bcb2",
+      "kind": "acceptance",
+      "text": "Mia wears a red coat.",
+      "file": "acceptance-081f03680e00bcb2.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "acceptance-0b6a58c80100ad64",
+      "kind": "acceptance",
+      "text": "Mia draws a green tree.",
+      "file": "acceptance-0b6a58c80100ad64.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "acceptance-161ff797ca36f9b0",
+      "kind": "acceptance",
+      "text": "Mia is drawing now.",
+      "file": "acceptance-161ff797ca36f9b0.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "acceptance-19a35f34cd1da710",
+      "kind": "acceptance",
+      "text": "A yellow butterfly lands on the flower.",
+      "file": "acceptance-19a35f34cd1da710.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "acceptance-23c289b00a1d5dc5",
+      "kind": "acceptance",
+      "text": "The bird has blue wings.",
+      "file": "acceptance-23c289b00a1d5dc5.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "acceptance-24ab0f26097a27cc",
+      "kind": "acceptance",
+      "text": "Drawing with friends is fun.",
+      "file": "acceptance-24ab0f26097a27cc.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "acceptance-2d3d9f13db37f811",
+      "kind": "acceptance",
+      "text": "The children count the colours in the rainbow.",
+      "file": "acceptance-2d3d9f13db37f811.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "acceptance-3ab4014e37118b7e",
+      "kind": "acceptance",
+      "text": "What about playing a game now?",
+      "file": "acceptance-3ab4014e37118b7e.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "acceptance-56a99d0d9fbc7a32",
+      "kind": "acceptance",
+      "text": "We walk around the lake.",
+      "file": "acceptance-56a99d0d9fbc7a32.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "acceptance-60e7beceb8fe0e49",
+      "kind": "acceptance",
+      "text": "We talk about our school.",
+      "file": "acceptance-60e7beceb8fe0e49.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "acceptance-610a501fea48ce62",
+      "kind": "acceptance",
+      "text": "What colour is the flower?",
+      "file": "acceptance-610a501fea48ce62.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "acceptance-7b1b59e831f41c5f",
+      "kind": "acceptance",
+      "text": "Mia colours the grape purple.",
+      "file": "acceptance-7b1b59e831f41c5f.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "acceptance-7b6a38995641d12e",
+      "kind": "acceptance",
+      "text": "Mia has a pink eraser.",
+      "file": "acceptance-7b6a38995641d12e.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "acceptance-8af3ca1543ae2095",
+      "kind": "acceptance",
+      "text": "A white cloud crosses the sky.",
+      "file": "acceptance-8af3ca1543ae2095.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "acceptance-8c3ab4c225d59358",
+      "kind": "acceptance",
+      "text": "Do you have any else questions?",
+      "file": "acceptance-8c3ab4c225d59358.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "acceptance-95c4f2500def17ce",
+      "kind": "acceptance",
+      "text": "Mia like her new schoolbag.",
+      "file": "acceptance-95c4f2500def17ce.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "acceptance-c35bb6ef9c46eea2",
+      "kind": "acceptance",
+      "text": "The orange leaf falls from the tree.",
+      "file": "acceptance-c35bb6ef9c46eea2.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "acceptance-eb516165243c8246",
+      "kind": "acceptance",
+      "text": "The desk is brown.",
+      "file": "acceptance-eb516165243c8246.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "acceptance-f43192e66e0802fc",
+      "kind": "acceptance",
+      "text": "The colours make a beautiful picture.",
+      "file": "acceptance-f43192e66e0802fc.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "acceptance-040cbad084d5712c",
+      "kind": "acceptance",
+      "text": "How old is your sister?",
+      "file": "acceptance-040cbad084d5712c.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-16ce334161d54f98",
+      "kind": "acceptance",
+      "text": "Mia makes a card for her mum.",
+      "file": "acceptance-16ce334161d54f98.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-177b9b9d5c90c145",
+      "kind": "acceptance",
+      "text": "We have a great teacher.",
+      "file": "acceptance-177b9b9d5c90c145.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-1c5e5105f7725411",
+      "kind": "acceptance",
+      "text": "Please light the candle.",
+      "file": "acceptance-1c5e5105f7725411.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-1ffcae3995a0d4cd",
+      "kind": "acceptance",
+      "text": "“you're” is short for “you are”.",
+      "file": "acceptance-1ffcae3995a0d4cd.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-26e3391f9f392c1b",
+      "kind": "acceptance",
+      "text": "Mia is eight years old.",
+      "file": "acceptance-26e3391f9f392c1b.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-306bc6abdf461b70",
+      "kind": "acceptance",
+      "text": "The bus arrives at nine.",
+      "file": "acceptance-306bc6abdf461b70.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-35df5a70595cc8af",
+      "kind": "acceptance",
+      "text": "Mia can count the balloons.",
+      "file": "acceptance-35df5a70595cc8af.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-36a6f3e66a4933a5",
+      "kind": "acceptance",
+      "text": "My grandpa is old.",
+      "file": "acceptance-36a6f3e66a4933a5.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-36c48ce87c7acbd1",
+      "kind": "acceptance",
+      "text": "Dad hands Mia a gift and says, “Here you are!”",
+      "file": "acceptance-36c48ce87c7acbd1.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-396fa09ad4891683",
+      "kind": "acceptance",
+      "text": "We sing at a birthday party.",
+      "file": "acceptance-396fa09ad4891683.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-3e610156c8a57224",
+      "kind": "acceptance",
+      "text": "There are six eggs.",
+      "file": "acceptance-3e610156c8a57224.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-57abeec4f9f10495",
+      "kind": "acceptance",
+      "text": "Mia is here.",
+      "file": "acceptance-57abeec4f9f10495.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-5f94e1669637b27c",
+      "kind": "acceptance",
+      "text": "Please hold this balloon.",
+      "file": "acceptance-5f94e1669637b27c.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-642fdc6d9efe0e6c",
+      "kind": "acceptance",
+      "text": "We share our toys.",
+      "file": "acceptance-642fdc6d9efe0e6c.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-64b9d35eb96230f3",
+      "kind": "acceptance",
+      "text": "There are ten fingers.",
+      "file": "acceptance-64b9d35eb96230f3.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-76621f381f4aa079",
+      "kind": "acceptance",
+      "text": "Write the correct number on the card.",
+      "file": "acceptance-76621f381f4aa079.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-7e607bb6337bb010",
+      "kind": "acceptance",
+      "text": "Mia reads a book with dad.",
+      "file": "acceptance-7e607bb6337bb010.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-83bf83b454b5dc94",
+      "kind": "acceptance",
+      "text": "There are three books on the desk.",
+      "file": "acceptance-83bf83b454b5dc94.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-900eea629821ec10",
+      "kind": "acceptance",
+      "text": "Mia draws a heart in the sand.",
+      "file": "acceptance-900eea629821ec10.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-9059cd91f90f1168",
+      "kind": "acceptance",
+      "text": "Mia has five balloons.",
+      "file": "acceptance-9059cd91f90f1168.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-90a331f40a6136e5",
+      "kind": "acceptance",
+      "text": "How many candles can you see?",
+      "file": "acceptance-90a331f40a6136e5.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-a66adf739c63175e",
+      "kind": "acceptance",
+      "text": "Please guess what is in the bag.",
+      "file": "acceptance-a66adf739c63175e.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-adffd19320413f89",
+      "kind": "acceptance",
+      "text": "How many books do you have?",
+      "file": "acceptance-adffd19320413f89.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-aea75efb658011de",
+      "kind": "acceptance",
+      "text": "Mia and Tom share a cake.",
+      "file": "acceptance-aea75efb658011de.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-c36034a116c14935",
+      "kind": "acceptance",
+      "text": "Four balloons are here, and four are yellow.",
+      "file": "acceptance-c36034a116c14935.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-d21e81b298225a4e",
+      "kind": "acceptance",
+      "text": "The children look happy.",
+      "file": "acceptance-d21e81b298225a4e.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-d35eadc32c33d31b",
+      "kind": "acceptance",
+      "text": "Mia has seven flowers.",
+      "file": "acceptance-d35eadc32c33d31b.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-d41d2eb6b053b787",
+      "kind": "acceptance",
+      "text": "Mum cuts the cake.",
+      "file": "acceptance-d41d2eb6b053b787.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-df39de7e73fa37a8",
+      "kind": "acceptance",
+      "text": "There is one cake on the table.",
+      "file": "acceptance-df39de7e73fa37a8.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-f1f075be1a90c78e",
+      "kind": "acceptance",
+      "text": "Mia feels ready to sing.",
+      "file": "acceptance-f1f075be1a90c78e.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "acceptance-048a07f5852b25af",
+      "kind": "acceptance",
+      "text": "Mia's favourite class is PE.",
+      "file": "acceptance-048a07f5852b25af.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "acceptance-0c772da5b59b18c5",
+      "kind": "acceptance",
+      "text": "Mia and her sister draw together.",
+      "file": "acceptance-0c772da5b59b18c5.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "acceptance-1a85ee550b010560",
+      "kind": "acceptance",
+      "text": "Mia calls her grandmother.",
+      "file": "acceptance-1a85ee550b010560.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "acceptance-284d71c14ab37045",
+      "kind": "acceptance",
+      "text": "Mia has a little brother.",
+      "file": "acceptance-284d71c14ab37045.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "acceptance-2b94b3be778d89c6",
+      "kind": "acceptance",
+      "text": "A nurse helps the sick child.",
+      "file": "acceptance-2b94b3be778d89c6.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "acceptance-2cacb5560081289a",
+      "kind": "acceptance",
+      "text": "Mia isn't at school today.",
+      "file": "acceptance-2cacb5560081289a.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "acceptance-30280dbeb25cf3ac",
+      "kind": "acceptance",
+      "text": "Mia's aunt is a doctor.",
+      "file": "acceptance-30280dbeb25cf3ac.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "acceptance-33cf1e74ace44fe7",
+      "kind": "acceptance",
+      "text": "Mia holds the baby gently.",
+      "file": "acceptance-33cf1e74ace44fe7.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "acceptance-3ed573bd774895f4",
+      "kind": "acceptance",
+      "text": "Mia walks with her father.",
+      "file": "acceptance-3ed573bd774895f4.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "acceptance-5eda604792506a01",
+      "kind": "acceptance",
+      "text": "Mia gives her sister a book.",
+      "file": "acceptance-5eda604792506a01.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "acceptance-6567ce56424a6dcc",
+      "kind": "acceptance",
+      "text": "Mia gives the puppy some water.",
+      "file": "acceptance-6567ce56424a6dcc.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "acceptance-6761f10ea4d7dcc0",
+      "kind": "acceptance",
+      "text": "The cook makes noodle soup.",
+      "file": "acceptance-6761f10ea4d7dcc0.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "acceptance-7b160cee73450d28",
+      "kind": "acceptance",
+      "text": "Mia helps her mother.",
+      "file": "acceptance-7b160cee73450d28.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "acceptance-830c843ff073b49b",
+      "kind": "acceptance",
+      "text": "Mia love her little sister.",
+      "file": "acceptance-830c843ff073b49b.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "acceptance-86b4c39b57f2a218",
+      "kind": "acceptance",
+      "text": "The teacher gives Mia a welcome smile.",
+      "file": "acceptance-86b4c39b57f2a218.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "acceptance-8884fb0a88abf23b",
+      "kind": "acceptance",
+      "text": "Mia wears a beautiful dress.",
+      "file": "acceptance-8884fb0a88abf23b.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "acceptance-95d762d6ade553f4",
+      "kind": "acceptance",
+      "text": "Mia visits her grandfather.",
+      "file": "acceptance-95d762d6ade553f4.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "acceptance-c6df034b69908a19",
+      "kind": "acceptance",
+      "text": "Mia loves her family.",
+      "file": "acceptance-c6df034b69908a19.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "acceptance-c94a6e619f810e3f",
+      "kind": "acceptance",
+      "text": "A small puppy makes a woof sound.",
+      "file": "acceptance-c94a6e619f810e3f.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "acceptance-cd6737e7dc22ab8c",
+      "kind": "acceptance",
+      "text": "Tom nods and says “yeah”.",
+      "file": "acceptance-cd6737e7dc22ab8c.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "acceptance-cfaeb4426bbc85d4",
+      "kind": "acceptance",
+      "text": "Mia's brother is tall.",
+      "file": "acceptance-cfaeb4426bbc85d4.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "acceptance-dceacd17b291c067",
+      "kind": "acceptance",
+      "text": "Mia's uncle is a driver.",
+      "file": "acceptance-dceacd17b291c067.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "acceptance-e34a54b5e441db12",
+      "kind": "acceptance",
+      "text": "Dad has strong arms.",
+      "file": "acceptance-e34a54b5e441db12.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "acceptance-f906b12080db65cd",
+      "kind": "acceptance",
+      "text": "The teacher helps Mia.",
+      "file": "acceptance-f906b12080db65cd.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "story-19fd887b53d7a297",
+      "kind": "story",
+      "text": "Mia smiles and gives a cheerful greeting. She says hello to Miss Li: “Hi! I am Mia. I'm new here.” Miss Li asks, “How are you?”",
+      "file": "story-19fd887b53d7a297.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "story-71b2671129937683",
+      "kind": "story",
+      "text": "Mia says goodbye and bye. They say, “See you tomorrow.” Mia answers, “Thanks.” She says thank you and smiles.",
+      "file": "story-71b2671129937683.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "story-a636985bf79308a8",
+      "kind": "story",
+      "text": "“Good afternoon!” says the teacher. Mia replies, “Nice to meet you.” She walks to her new class and says the word too.",
+      "file": "story-a636985bf79308a8.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "story-bbacaaaee18e1903",
+      "kind": "story",
+      "text": "Mia says, “I am fine. How are you?” Miss Li smiles. “Good morning! It is a good morning,” she says.",
+      "file": "story-bbacaaaee18e1903.mp3",
+      "sources": [
+        "v2.1-unit1"
+      ]
+    },
+    {
+      "id": "story-121d745a671583fb",
+      "kind": "story",
+      "text": "My friend gives me a red apple. This is Mr Green, and he is kind.",
+      "file": "story-121d745a671583fb.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "story-37370fbcd647daff",
+      "kind": "story",
+      "text": "Let us play a game. Let's start now. OK?",
+      "file": "story-37370fbcd647daff.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "story-37758cf0b20dc935",
+      "kind": "story",
+      "text": "He is Tom. He's my classmate. She is Mia. She's my friend.",
+      "file": "story-37758cf0b20dc935.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "story-5a146a934c1560d1",
+      "kind": "story",
+      "text": "What's your name? What class are you in? Please write your name here.",
+      "file": "story-5a146a934c1560d1.mp3",
+      "sources": [
+        "v2.1-unit2"
+      ]
+    },
+    {
+      "id": "story-51e09bf81ee9b60c",
+      "kind": "story",
+      "text": "Show me a cool ear and a wing. Count two feet and one hand. An owl can have a face.",
+      "file": "story-51e09bf81ee9b60c.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "story-6969102520761f68",
+      "kind": "story",
+      "text": "This part of the body has a head and one arm. Look at the picture.",
+      "file": "story-6969102520761f68.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "story-70e0cd250fb0d06a",
+      "kind": "story",
+      "text": "Oh, wow! Look at my leg. Ha-ha! My foot is fine. Yes, no problem.",
+      "file": "story-70e0cd250fb0d06a.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "story-943598ed8d6c8256",
+      "kind": "story",
+      "text": "It is a small nose. It's big! An eye, a mouth and a face are here.",
+      "file": "story-943598ed8d6c8256.mp3",
+      "sources": [
+        "v2.1-unit3"
+      ]
+    },
+    {
+      "id": "story-4fef8e3a0f645745",
+      "kind": "story",
+      "text": "That is a panda on the schoolbag. The pencil-case is here, but I don't know.",
+      "file": "story-4fef8e3a0f645745.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "story-510ff74a7ed310cc",
+      "kind": "story",
+      "text": "Put the book and the crayon in the bag, please.",
+      "file": "story-510ff74a7ed310cc.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "story-694773c88580cad7",
+      "kind": "story",
+      "text": "At school, this new thing is a red pen and a pencil. The eraser is so long, and the ruler is long too.",
+      "file": "story-694773c88580cad7.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "story-fc6bf9f94cf85218",
+      "kind": "story",
+      "text": "Mum says our desk is not tidy. The boy tidies the room with Mum.",
+      "file": "story-fc6bf9f94cf85218.mp3",
+      "sources": [
+        "v2.1-unit4"
+      ]
+    },
+    {
+      "id": "story-53dbbb3f1f538e2e",
+      "kind": "story",
+      "text": "The colour around the sun is red and yellow.",
+      "file": "story-53dbbb3f1f538e2e.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "story-a2ac1c16c538e221",
+      "kind": "story",
+      "text": "The white rainbow has green, blue and purple lights. What else can you see?",
+      "file": "story-a2ac1c16c538e221.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "story-a6050eb1be9a2f9f",
+      "kind": "story",
+      "text": "What about the orange paint now? We can make the picture right.",
+      "file": "story-a6050eb1be9a2f9f.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "story-f246ebdcc41441ac",
+      "kind": "story",
+      "text": "It is fun to like the black, brown and pink colours.",
+      "file": "story-f246ebdcc41441ac.mp3",
+      "sources": [
+        "v2.1-unit5"
+      ]
+    },
+    {
+      "id": "story-89f12f9abc4698f8",
+      "kind": "story",
+      "text": "Count the candles. The candle numbers are six, seven, nine and ten. You're ready for cake, Dad!",
+      "file": "story-89f12f9abc4698f8.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "story-ab5906c682ebf500",
+      "kind": "story",
+      "text": "The cake is ready. We share it and have a great time. A red heart is on it.",
+      "file": "story-ab5906c682ebf500.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "story-bf6d0abdc7c74563",
+      "kind": "story",
+      "text": "One child is four, and another is eight. We are happy at the birthday. How old are you? Can you guess?",
+      "file": "story-bf6d0abdc7c74563.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "story-d63cc4e2337ac503",
+      "kind": "story",
+      "text": "The number five is on a balloon. How many balloons can you see? Three are here. Here you are!",
+      "file": "story-d63cc4e2337ac503.mp3",
+      "sources": [
+        "v2.1-unit6"
+      ]
+    },
+    {
+      "id": "story-222d5df958e02604",
+      "kind": "story",
+      "text": "My sister hears a woof. The puppy says yeah, and her smile isn't small.",
+      "file": "story-222d5df958e02604.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "story-3de20214e7d2a50e",
+      "kind": "story",
+      "text": "My family can welcome our mother, father, brother and baby.",
+      "file": "story-3de20214e7d2a50e.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "story-5cca889d83a4ac64",
+      "kind": "story",
+      "text": "Grandfather, grandmother, nurse, teacher and doctor all love PE.",
+      "file": "story-5cca889d83a4ac64.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    },
+    {
+      "id": "story-c63e54bbd4f16048",
+      "kind": "story",
+      "text": "The beautiful garden is strong and tall. A cook and a driver work there. They love the place.",
+      "file": "story-c63e54bbd4f16048.mp3",
+      "sources": [
+        "v2.1-unit7"
+      ]
+    }
+  ]
+}
